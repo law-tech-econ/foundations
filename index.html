@@ -2,352 +2,1351 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Foundations: Law &amp; Technology &amp; Economics · Course manual 2027</title>
-<meta name="description" content="Course manual for Foundations: Law & Technology & Economics (R_LTCLED), Vrije Universiteit Amsterdam, Period 3, 2027. Thibault Schrepel.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Foundations 2027 · Course manual</title>
+<meta name="description" content="Course manual for Foundations: Law &amp; Technology &amp; Economics (R_LTCLED), Vrije Universiteit Amsterdam, Period 3, 2027. Thibault Schrepel.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Jost:wght@300..600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap">
 <style>
-:root{--bg:#f6f7f8;--paper:#ffffff;--ink:#14181f;--mu:#5f6673;--line:rgba(20,24,31,.14);--sea:#2f5d73;--sea2:#7fa3b5;--red:#b8322a;--hl:#fff4c2}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.65 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--sea);text-underline-offset:3px}
-.hero{position:relative;overflow:hidden;background:var(--paper);border-bottom:1px solid var(--line)}
-.hero .in{max-width:1080px;margin:0 auto;padding:64px 28px 0;position:relative;z-index:2}
-.eyebrow{font-size:12.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--sea);font-weight:500}
-.eyebrow b{color:var(--red);letter-spacing:0;margin-right:12px;font-weight:600}
-h1{font-family:'Bodoni Moda',serif;font-variation-settings:'opsz' 40;font-weight:500;font-size:clamp(40px,6.4vw,78px);line-height:1.02;letter-spacing:-.015em;margin:18px 0 10px}
-h1 span{display:block;font-family:Jost,sans-serif;font-weight:300;color:var(--sea);letter-spacing:-.02em;font-size:.62em;margin-top:8px}
-.meta{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:22px;font-size:14.5px;color:var(--mu)}
-.meta strong{color:var(--ink);font-weight:500}
-.scene{display:block;width:100%;height:auto;margin-top:30px}
-.scene .ln{fill:none;stroke:rgba(20,24,31,.55);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round}
-.scene .fill{fill:var(--paper)}
-.scene .wave{fill:none;stroke:var(--sea2);stroke-width:1}
-.scene .red{fill:none;stroke:var(--red);stroke-width:1.2}
-.scene .beam{fill:rgba(184,50,42,.06)}
-.drawn{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.6s cubic-bezier(.4,0,.2,1) forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-@media (prefers-reduced-motion:reduce){.drawn{animation:none;stroke-dashoffset:0}.anim{display:none}}
-.layout{max-width:1080px;margin:0 auto;padding:48px 28px 80px;display:grid;grid-template-columns:220px 1fr;gap:56px}
-nav.toc{position:sticky;top:24px;align-self:start;font-size:14px}
-nav.toc p{font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
-nav.toc a{display:block;color:var(--ink);text-decoration:none;padding:5px 0 5px 12px;border-left:1px solid var(--line)}
-nav.toc a:hover,nav.toc a.on{border-left-color:var(--red);color:var(--sea)}
-main section{margin-bottom:64px;scroll-margin-top:20px}
-h2{font-family:'Bodoni Moda',serif;font-variation-settings:'opsz' 36;font-weight:500;font-size:clamp(28px,3.4vw,38px);line-height:1.12;margin-bottom:6px}
-h2 small{display:block;font-family:Jost,sans-serif;font-size:12.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--red);font-weight:500;margin-bottom:8px}
-h3{font-family:'Bodoni Moda',serif;font-variation-settings:'opsz' 28;font-weight:500;font-size:22px;margin:30px 0 8px}
-p{margin:12px 0;max-width:72ch}
-.lead{font-size:19px;font-weight:300;color:#2c323c}
-ul,ol{margin:10px 0 10px 22px;max-width:72ch}li{margin:6px 0}
-.q{font-family:'Bodoni Moda',serif;font-variation-settings:'opsz' 36;font-size:clamp(24px,3vw,32px);line-height:1.25;margin:26px 0;padding:6px 0 6px 22px;border-left:2px solid var(--red)}
-table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15.5px;background:var(--paper)}
-th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
-th{font-weight:500;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mu);border-bottom:1px solid rgba(20,24,31,.35)}
-td i{color:#2c323c}
-.wrap{overflow-x:auto}
-.card{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:20px 0}
-.card div{background:var(--paper);padding:18px}
-.card b{display:block;font-family:'Bodoni Moda',serif;font-variation-settings:'opsz' 28;font-weight:500;font-size:28px;color:var(--sea);line-height:1}
-.card span{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mu);margin:8px 0 4px}
-.card p{margin:0;font-size:15px;color:#2c323c}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:22px 0}
-.facts div{border-top:1px solid var(--ink);padding-top:10px}
-.facts b{display:block;font-family:"Bodoni Moda",serif;font-variation-settings:"opsz" 36;font-weight:500;font-size:clamp(24px,2.6vw,30px);line-height:1.05;white-space:nowrap}
-.facts span{font-size:14px;color:var(--mu);line-height:1.35;display:block;margin-top:4px}
-.note{background:var(--paper);border:1px solid var(--line);padding:16px 20px;margin:20px 0;font-size:15.5px}
-.note strong{font-weight:500}
-.rule{display:flex;gap:16px;align-items:flex-start;background:var(--ink);color:#eef0f3;padding:20px 24px;margin:22px 0}
-.rule b{color:#fff;font-weight:500}
-.rule svg{flex:none;margin-top:3px}
-mark{background:var(--hl);padding:0 3px;color:inherit}
-.src{font-size:13.5px;color:var(--mu)}
-.src li{margin:3px 0}
-footer{border-top:1px solid var(--line);padding:26px 28px 40px;max-width:1080px;margin:0 auto;font-size:13.5px;color:var(--mu);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-footer b{color:var(--red);margin-right:10px}
-@media(max-width:860px){.layout{grid-template-columns:1fr;gap:10px}nav.toc{position:static;margin-bottom:24px}.facts{grid-template-columns:repeat(2,1fr)}.card{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.card{grid-template-columns:1fr}.hero .in{padding-top:40px}th,td{padding:9px 8px}}
-@media print{nav.toc{display:none}.layout{grid-template-columns:1fr}.anim{display:none}mark{background:none}}
+/* One editorial column, as in the LAW 6337 site. Hero: Texel drawn live (sea, dunes, lighthouse, ferry, gulls). Schedule: a ferry line. Each session: claim, class, readings, self-check. */
+:root{
+  --bg:#eef1f3;
+  --surface:#f9fafa;
+  --surface-2:#e2e8ec;
+  --ink:#16202a;
+  --muted:#4d5a67;
+  --rule:#c8d1d8;
+  --sea:#2f5d73;
+  --beacon:#b8322a;
+  --marram:#4f6b3a;
+  --sand:#a77b1f;
+  --on-accent:#ffffff;
+  --hl:#fff1b8;
+  --sky-top:#dfe9ef;
+  --sky-bottom:#f6f1e6;
+  --water:#b9cfdb;
+  --water-line:#7f9fb2;
+  --dune:#d9cfb6;
+  --dune-2:#c3b996;
+  --grass:#8d9a6a;
+  --hull:#1f2b36;
+  --cabin:#ffffff;
+  --gull:#3c4a57;
+  --beam:255,236,170;
+  --water-deep:#9dbccd;
+  --cloud:#ffffff;
+  --foam:#ffffff;
+  --seal:#6e6a64;
+  --is-dark:0;
+  --focus:#1d4ed8;
+  --f-display:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --f-body:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --step--1:clamp(.8rem,.77rem + .15vw,.875rem);
+  --step-0:clamp(.98rem,.94rem + .2vw,1.08rem);
+  --step-1:clamp(1.2rem,1.1rem + .5vw,1.42rem);
+  --step-2:clamp(1.45rem,1.28rem + .9vw,2rem);
+  --step-3:clamp(1.9rem,1.55rem + 1.8vw,2.9rem);
+  --step-4:clamp(2.4rem,1.7rem + 3.4vw,4.6rem);
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0d141b; --surface:#151e28; --surface-2:#1c2733; --ink:#edf1f5; --muted:#a3afbb; --rule:#2b3846;
+    --sea:#79b3cf; --beacon:#ec7468; --marram:#9fc07f; --sand:#e2b65a; --on-accent:#0d141b; --hl:#5a4a12;
+    --sky-top:#08101b; --sky-bottom:#1c2a3d; --water:#12273a; --water-line:#2f5570; --dune:#1d2a33; --dune-2:#16212a; --grass:#2e3d33;
+    --hull:#03070b; --cabin:#c9d4de; --gull:#9fb0bf; --beam:255,226,140; --focus:#8ab4ff; --water-deep:#0b1c2b; --cloud:#24344a; --foam:#8fb0c6; --seal:#55616c; --is-dark:1;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0d141b; --surface:#151e28; --surface-2:#1c2733; --ink:#edf1f5; --muted:#a3afbb; --rule:#2b3846;
+  --sea:#79b3cf; --beacon:#ec7468; --marram:#9fc07f; --sand:#e2b65a; --on-accent:#0d141b; --hl:#5a4a12;
+  --sky-top:#08101b; --sky-bottom:#1c2a3d; --water:#12273a; --water-line:#2f5570; --dune:#1d2a33; --dune-2:#16212a; --grass:#2e3d33;
+  --hull:#03070b; --cabin:#c9d4de; --gull:#9fb0bf; --beam:255,226,140; --focus:#8ab4ff; --water-deep:#0b1c2b; --cloud:#24344a; --foam:#8fb0c6; --seal:#55616c; --is-dark:1;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:var(--step-0);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:var(--sea);text-underline-offset:.18em;text-decoration-thickness:1.5px}
+a:hover{color:var(--sea)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+h1,h2,h3,h4{text-wrap:balance;margin:0}
+p{margin:0}
+.wrap{max-width:1120px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+.eyebrow{font-family:var(--f-body);font-variation-settings:"wdth" 80;font-weight:700;text-transform:uppercase;letter-spacing:.13em;font-size:var(--step--1);color:var(--muted)}
+.meta{font-size:var(--step--1);color:var(--muted)}
+.tabnum{font-variant-numeric:tabular-nums}
+.tba{background:var(--hl);padding:.05em .35em;border-radius:4px;white-space:nowrap}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;align-items:center;gap:1rem;padding-block:.6rem;overflow-x:auto;scrollbar-width:none}
+.nav .wrap::-webkit-scrollbar{display:none}
+.nav .brand{font-weight:700;white-space:nowrap;font-size:var(--step--1);letter-spacing:.04em}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0 0 0 auto;padding:0}
+.nav a{display:block;text-decoration:none;font-variation-settings:"wdth" 82;font-weight:600;font-size:var(--step--1);letter-spacing:.06em;text-transform:uppercase;padding:.35rem .6rem;border-radius:999px;white-space:nowrap}
+.nav a:hover{background:var(--surface-2);color:var(--ink)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;isolation:isolate;border-bottom:1px solid var(--rule)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block}
+.hero-inner{padding-block:clamp(2.5rem,6vw,4.6rem) clamp(15rem,25vw,22rem);display:grid;gap:1.3rem}
+.hero-inner > *{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero-inner > :nth-child(2){animation-delay:.08s}.hero-inner > :nth-child(3){animation-delay:.18s}.hero-inner > :nth-child(4){animation-delay:.28s}.hero-inner > :nth-child(5){animation-delay:.38s}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hint{position:absolute;left:max(16px,calc((100% - 1120px)/2 + clamp(16px,4vw,40px)));bottom:4.6rem;margin:0;font-size:.78rem;font-weight:600;letter-spacing:.02em;padding:.3rem .75rem;border-radius:999px;background:color-mix(in srgb,var(--surface) 78%,transparent);border:1px solid var(--rule);color:var(--muted);pointer-events:none;animation:bob 3.2s ease-in-out infinite}
+.hint.on{color:var(--sea);border-color:var(--sea)}
+@keyframes bob{50%{transform:translateY(-4px)}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+/* sea strip above the footer */
+.sea-strip{position:relative;height:84px;overflow:hidden;margin-top:2rem}
+.sea-strip svg.waves{position:absolute;left:0;bottom:0;width:200%;height:60px}
+.sea-strip .w1{fill:var(--water);animation:drift 26s linear infinite}
+.sea-strip .w2{fill:var(--water-deep);opacity:.85;animation:drift 17s linear infinite reverse}
+@keyframes drift{to{transform:translateX(-50%)}}
+.mini{position:absolute;bottom:30px;left:-60px;width:44px;height:48px;animation:sail 48s linear infinite}
+.mini svg{width:100%;height:100%;animation:bob 2.6s ease-in-out infinite}
+.mini.m2{width:30px;height:33px;bottom:36px;animation-duration:70s;animation-delay:-30s}
+@keyframes sail{to{transform:translateX(calc(100vw + 120px))}}
+.hero h1{font-family:var(--f-display);font-weight:650;font-size:var(--step-4);line-height:1.02;letter-spacing:-.015em;max-width:15ch}
+.hero h1 .acc{color:var(--sea)}
+.hero h1 small{display:block;font-family:var(--f-body);font-weight:600;font-size:var(--step-1);letter-spacing:0;color:var(--muted);margin-bottom:.5rem}
+.lede{max-width:60ch;font-size:var(--step-1);line-height:1.45}
+.question{font-family:var(--f-display);font-weight:600;font-size:var(--step-2);line-height:1.2;max-width:26ch}
+.question span{background:linear-gradient(transparent 62%,color-mix(in srgb,var(--sand) 40%,transparent) 62%)}
+.status{display:inline-flex;align-items:center;gap:.6rem;width:fit-content;padding:.45rem .9rem;border-radius:999px;background:var(--surface);border:1px solid var(--rule);font-size:var(--step--1);font-weight:600}
+.pulse{width:.6rem;height:.6rem;border-radius:50%;background:var(--beacon);box-shadow:0 0 0 0 color-mix(in srgb,var(--beacon) 60%,transparent);animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 .7rem transparent}100%{box-shadow:0 0 0 0 transparent}}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:var(--radius);overflow:hidden;margin-top:-3.2rem;position:relative;z-index:2}
+.fact{background:var(--surface);padding:1rem 1.15rem;display:grid;gap:.25rem;align-content:start;min-width:0}
+.fact b{font-weight:650}
+.fact small{color:var(--muted);font-size:var(--step--1)}
+
+/* ticker */
+.ticker{margin-top:2.2rem;border-block:1px solid var(--rule);background:var(--ink);color:var(--bg);overflow:hidden}
+.ticker-track{display:flex;width:max-content;animation:tick 75s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-track p{display:flex;gap:2.4rem;padding:.7rem 1.2rem;white-space:nowrap;font-size:var(--step--1);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.ticker-track p span::after{content:"◆";margin-left:2.4rem;color:var(--sand)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* sections */
+section.block{padding-block:clamp(3rem,7vw,5.5rem)}
+.section-head{display:grid;gap:.6rem;margin-bottom:2rem;max-width:70ch}
+.section-head h2{font-family:var(--f-display);font-weight:650;font-size:var(--step-3);line-height:1.08;letter-spacing:-.01em}
+.section-head p{color:var(--muted)}
+
+/* claims */
+.theses{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.2rem}
+.thesis{position:relative;padding:1.4rem 1.3rem 1.3rem;border-top:4px solid var(--c);background:var(--surface);border-radius:0 0 var(--radius) var(--radius);display:grid;gap:.9rem;align-content:start;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.thesis:hover{transform:translateY(-4px)}
+.thesis blockquote{margin:0;font-family:var(--f-display);font-weight:550;font-size:var(--step-1);line-height:1.3}
+.thesis .meta{font-weight:600}
+.c1{--c:var(--sea)}.c2{--c:var(--beacon)}.c3{--c:var(--marram)}.c4{--c:var(--sand)}
+
+/* ferry line */
+.route-wrap{position:relative;background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:2.2rem clamp(1rem,3vw,2rem) 1.6rem;overflow:hidden}
+.weeks{display:grid;grid-template-columns:3fr 3fr 3fr 1fr;gap:.8rem;margin-bottom:1rem}
+.weeks span{font-variation-settings:"wdth" 80;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;color:var(--muted);border-bottom:2px solid var(--c);padding-bottom:.3rem}
+.route{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:.6rem;position:relative}
+.route::before{content:"";position:absolute;left:5%;right:5%;top:15px;height:8px;border-radius:8px;background:linear-gradient(90deg,var(--sea) 0 32%,var(--beacon) 32% 64%,var(--marram) 64% 92%,var(--sand) 92% 100%)}
+.stop{position:relative;display:grid;justify-items:center;text-align:center;gap:.4rem;min-width:0}
+.dot{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--c,var(--surface));color:var(--on-accent);font-weight:800;font-size:.9rem;position:relative;z-index:1;border:3px solid var(--surface)}
+.stop.minor .dot{width:20px;height:20px;margin-block:9px;background:var(--surface);border:4px solid var(--ink)}
+.stop .when{font-size:.75rem;color:var(--muted)}
+.stop .what{font-weight:650;font-size:.82rem;line-height:1.3}
+.stop a{text-decoration:none}
+.ferry{position:absolute;top:calc(2.2rem + 2rem + 10px);left:calc(clamp(1rem,3vw,2rem) + 1%);width:38px;height:12px;border-radius:2px 2px 9px 9px;background:var(--hull);box-shadow:0 0 0 3px var(--surface);animation:ride 18s cubic-bezier(.6,0,.4,1) infinite;z-index:2;pointer-events:none}
+.ferry::before{content:"";position:absolute;left:7px;top:-8px;width:20px;height:8px;border-radius:2px 2px 0 0;background:var(--cabin);box-shadow:inset 0 0 0 1.5px var(--hull)}
+.ferry::after{content:"";position:absolute;left:15px;top:-13px;width:5px;height:6px;background:var(--beacon)}
+@keyframes ride{0%,10%{transform:translateX(0)}90%,100%{transform:translateX(min(88vw,990px))}}
+.route-note{margin-top:1.4rem;color:var(--muted);font-size:var(--step--1)}
+@media (max-width:860px){
+  .weeks{display:none}
+  .route{grid-template-columns:1fr;gap:.9rem}
+  .route::before{left:15px;right:auto;top:10px;bottom:10px;width:8px;height:auto;background:linear-gradient(180deg,var(--sea) 0 32%,var(--beacon) 32% 64%,var(--marram) 64% 92%,var(--sand) 92% 100%)}
+  .stop{grid-template-columns:38px 1fr;justify-items:start;text-align:left;align-items:center;column-gap:.9rem;row-gap:0}
+  .stop .dot{grid-row:span 2;justify-self:center}
+  .stop.minor .dot{margin:0}
+  .ferry{display:none}
+}
+
+/* Texel */
+.island{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:var(--radius);overflow:hidden}
+.island div{background:var(--surface);padding:1.1rem 1.2rem;display:grid;gap:.2rem;align-content:start}
+.island b{font-family:var(--f-display);font-weight:650;font-size:clamp(1.6rem,1.3rem + 1.2vw,2.2rem);line-height:1.05;color:var(--sea);white-space:nowrap}
+.island span{color:var(--muted);font-size:.92rem;line-height:1.4}
+.stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.stage{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:1.2rem 1.25rem;display:grid;gap:.55rem;align-content:start;position:relative;overflow:hidden}
+.stage::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--c)}
+.stage h3{font-family:var(--f-display);font-weight:650;font-size:var(--step-1);line-height:1.2}
+.stage p{font-size:.95rem;color:var(--muted)}
+
+/* sessions */
+.session{display:grid;gap:1.4rem;padding-block:2.4rem;border-top:1px solid var(--rule)}
+.session:first-of-type{border-top:0;padding-top:0}
+.session-head{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.session-head .dot{border-color:var(--bg)}
+.session-head h3{font-family:var(--f-display);font-weight:650;font-size:var(--step-2);line-height:1.12}
+.session-head .meta{width:100%}
+.part{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:1.6rem;background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:clamp(1.1rem,3vw,1.8rem)}
+.part + .part{margin-top:1.2rem}
+@media (max-width:860px){.part{grid-template-columns:1fr}}
+.part h4{font-size:var(--step-1);font-weight:700;font-variation-settings:"wdth" 90;line-height:1.25}
+.bet{border-left:4px solid var(--c);padding:.2rem 0 .2rem 1rem;display:grid;gap:.2rem}
+.bet p{font-family:var(--f-display);font-weight:600;font-size:var(--step-1);line-height:1.3}
+.col{display:grid;gap:1.1rem;align-content:start;min-width:0}
+.label{font-variation-settings:"wdth" 80;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;color:var(--muted)}
+.tag{display:inline-block;font-size:.72rem;font-weight:600;padding:.1rem .55rem;border-radius:999px;border:1px solid currentColor;color:var(--c);margin-left:.35rem;vertical-align:.1em;white-space:nowrap}
+.game{display:grid;gap:.15rem}
+.game b{font-weight:700}
+.fact-box{background:var(--surface-2);border-radius:10px;padding:.9rem 1rem;font-size:var(--step--1);display:grid;gap:.35rem}
+.fact-box b{font-weight:700}
+.roles{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.95rem}
+.roles li{padding-left:1.1rem;position:relative}
+.roles li::before{content:"";position:absolute;left:0;top:.6em;width:.45rem;height:.45rem;border-radius:2px;background:var(--c)}
+ul.reads{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+ul.reads li{font-size:.94rem;line-height:1.45;padding-left:1.1rem;position:relative}
+ul.reads li::before{content:"";position:absolute;left:0;top:.6em;width:.45rem;height:.45rem;border-radius:50%;background:var(--c)}
+ul.reads.opt li::before{background:transparent;border:1.5px solid var(--c)}
+ul.reads .src{color:var(--muted)}
+.checks{display:grid;gap:.4rem}
+.checks label{display:grid;grid-template-columns:auto 1fr;gap:.6rem;align-items:start;font-size:.94rem;cursor:pointer;padding:.35rem .4rem;border-radius:8px}
+.checks label:hover{background:var(--surface-2)}
+.checks input{width:1.05rem;height:1.05rem;margin-top:.25rem;accent-color:var(--c)}
+.checks input:checked + span{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--c)}
+.progress{display:flex;align-items:center;gap:.6rem;font-size:.75rem;color:var(--muted);font-weight:600}
+.bar{flex:1;height:4px;border-radius:4px;background:var(--surface-2);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--c);transition:width .5s cubic-bezier(.2,.7,.2,1)}
+
+/* card */
+.card-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1.4rem}
+@media (max-width:900px){.card-grid{grid-template-columns:1fr}}
+.hcard{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:clamp(1.1rem,3vw,1.8rem);display:grid;gap:1rem;position:relative}
+.hcard::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;border-radius:var(--radius) var(--radius) 0 0;background:linear-gradient(90deg,var(--sea),var(--beacon),var(--marram),var(--sand))}
+.field{display:grid;gap:.35rem}
+.field label{font-weight:650;font-size:.95rem;display:flex;gap:.6rem;align-items:baseline}
+.field label .n{font-size:.75rem;color:var(--muted);font-weight:700}
+.field textarea{font:inherit;font-size:.95rem;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:.65rem .75rem;min-height:3.2rem;resize:vertical;width:100%}
+.field textarea::placeholder{color:var(--muted);opacity:.85}
+.btns{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+button{font:inherit;font-weight:650;font-size:.9rem;border-radius:999px;padding:.55rem 1rem;cursor:pointer;border:1px solid var(--ink);background:var(--ink);color:var(--bg);transition:transform .2s ease}
+button.ghost{background:transparent;color:var(--ink)}
+button:hover{transform:translateY(-1px)}
+.saved{font-size:.75rem;color:var(--muted)}
+.example{background:var(--surface-2);border-radius:var(--radius);padding:clamp(1.1rem,3vw,1.8rem);display:grid;gap:.85rem;align-content:start}
+.example ol{margin:0;padding-left:1.4rem;display:grid;gap:.7rem;font-size:.93rem}
+.example ol li::marker{color:var(--muted);font-weight:700}
+.example h3{font-family:var(--f-display);font-weight:650;font-size:var(--step-1)}
+
+/* tables */
+.table-wrap{overflow-x:auto;border:1px solid var(--rule);border-radius:var(--radius);background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:.85rem 1rem;border-bottom:1px solid var(--rule)}
+tr:last-child td{border-bottom:0}
+th{font-variation-settings:"wdth" 80;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:.72rem;color:var(--muted)}
+td:first-child{font-weight:650}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
+.panel{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:clamp(1.1rem,3vw,1.6rem);display:grid;gap:.8rem;align-content:start;min-width:0}
+.panel h3{font-size:var(--step-1);font-weight:700;font-variation-settings:"wdth" 90}
+.panel ul,.panel ol{margin:0;padding-left:1.15rem;display:grid;gap:.45rem}
+.big-num{font-family:var(--f-display);font-weight:650;font-size:var(--step-3);line-height:1;color:var(--sea)}
+.outcomes{counter-reset:o;list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+.outcomes li{counter-increment:o;display:grid;grid-template-columns:2rem 1fr;gap:.6rem;align-items:baseline}
+.outcomes li::before{content:counter(o);font-family:var(--f-display);font-weight:650;font-size:1.4rem;color:var(--marram)}
+.policies{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.policy{border-top:2px solid var(--ink);padding-top:.8rem;display:grid;gap:.4rem;align-content:start}
+.policy.key{border-top-color:var(--beacon)}
+.policy h3{font-size:1rem;font-weight:700}
+.policy p{font-size:.93rem;color:var(--muted)}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.res a{display:grid;gap:.3rem;align-content:start;text-decoration:none;background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:1rem 1.1rem;transition:border-color .2s ease,transform .2s ease}
+.res a:hover{border-color:var(--sea);transform:translateY(-2px);color:var(--ink)}
+.res a span{color:var(--muted);font-size:.9rem}
+.sources{margin-top:1.6rem;font-size:.88rem;color:var(--muted);display:grid;gap:.3rem}
+footer{border-top:1px solid var(--rule);padding-block:2.5rem;display:grid;gap:.5rem}
+footer .sign{font-family:var(--f-display);font-weight:600;font-size:var(--step-2)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ticker-track{animation:none;width:auto}
+  .ticker-track p{white-space:normal;flex-wrap:wrap;row-gap:.4rem}
+  .ticker-track p[aria-hidden="true"]{display:none}
+  .ferry,.pulse,.hint,.mini,.mini svg,.sea-strip .w1,.sea-strip .w2,.hero-inner > *{animation:none}
+  .mini{display:none}
+  .ferry{display:none}
+  .thesis,.res a,button{transition:none}
+}
+@media print{
+  .nav,.ticker,.ferry,.btns,.hero canvas,.hint,.sea-strip{display:none}
+  .reveal{opacity:1!important;transform:none!important}
+  body{background:#fff}
+  .hero-inner{padding-bottom:2rem}
+  .facts{margin-top:1rem}
+  .part,.panel,.thesis{break-inside:avoid}
+}
 </style>
 </head>
 <body>
 
-<header class="hero">
- <div class="in">
-  <p class="eyebrow"><b>×××</b>Vrije Universiteit Amsterdam · Faculty of Law · Period 3, 2027</p>
-  <h1>Foundations: Law &amp; Technology &amp; Economics<span>Course manual</span></h1>
-  <div class="meta">
-   <span><strong>R_LTCLED</strong> · 6 EC · Master Law</span>
-   <span>Coordinator and teacher: <strong>dr. Thibault Schrepel</strong></span>
-   <span>Contact: <a href="mailto:t.schrepel@vu.nl">t.schrepel@vu.nl</a></span>
+<nav class="nav" aria-label="Course sections">
+  <div class="wrap">
+    <span class="brand">R_LTCLED · 2027</span>
+    <ul>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#texel">Texel</a></li>
+      <li><a href="#sessions">Sessions</a></li>
+      <li><a href="#card">Hypothesis card</a></li>
+      <li><a href="#toolboxes">Toolboxes</a></li>
+      <li><a href="#grading">Grading</a></li>
+      <li><a href="#policies">Policies</a></li>
+      <li><a href="#resources">Resources</a></li>
+    </ul>
   </div>
- </div>
- <!-- Texel in fine line: dunes, the lighthouse at De Cocksdorp, sheep, the ferry, the Wadden Sea -->
- <svg class="scene" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-  <defs><clipPath id="cl"><rect width="1600" height="300"/></clipPath></defs>
-  <g clip-path="url(#cl)">
-   <path class="beam anim" d="M1236,92 L1600,40 L1600,150 Z"><animate attributeName="opacity" values="0;1;0" dur="6s" repeatCount="indefinite"/></path>
-   <path class="ln drawn" pathLength="1" d="M0,212 C120,196 200,170 300,182 C400,194 460,160 560,168 C660,176 720,200 820,196 C920,192 980,168 1080,172 C1160,176 1200,190 1260,188 C1340,186 1420,170 1500,176 C1550,180 1580,186 1600,188"/>
-   <path class="ln drawn" pathLength="1" style="animation-delay:.3s" d="M0,230 C140,222 260,206 380,214 C500,222 600,206 720,212 C860,220 980,204 1120,212 C1260,220 1400,206 1600,214"/>
-   <g class="ln drawn" pathLength="1" style="animation-delay:.6s">
-    <path pathLength="1" d="M1218,182 L1224,96 L1248,96 L1254,182"/>
-   </g>
-   <path class="red drawn" pathLength="1" style="animation-delay:.8s" d="M1224,96 L1248,96 L1250,124 L1222,124 Z M1221,140 L1251,140 L1252,158 L1220,158 Z"/>
-   <path class="ln drawn" pathLength="1" style="animation-delay:1s" d="M1220,96 L1252,96 M1226,96 L1226,82 L1246,82 L1246,96 M1229,82 L1236,72 L1243,82 M1236,72 L1236,66"/>
-   <g class="ln" style="opacity:.8">
-    <path d="M430,176 c0,-10 22,-10 26,-2 c6,-2 12,2 12,8 c0,6 -6,8 -12,6 l-24,0 c-4,0 -6,-6 -2,-12 z M436,188 l0,8 M460,188 l0,8 M468,178 c4,-2 8,0 8,4"/>
-    <path d="M520,172 c0,-10 22,-10 26,-2 c6,-2 12,2 12,8 c0,6 -6,8 -12,6 l-24,0 c-4,0 -6,-6 -2,-12 z M526,184 l0,8 M550,184 l0,8 M558,174 c4,-2 8,0 8,4"/>
-   </g>
-   <path class="wave" d="M-80,248 q20,-4 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0"><animateTransform attributeName="transform" type="translate" values="0 0;40 0" dur="4s" repeatCount="indefinite"/></path>
-   <path class="wave" style="opacity:.6" d="M-80,266 q20,-4 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0"><animateTransform attributeName="transform" type="translate" values="0 0;-40 0" dur="5.5s" repeatCount="indefinite"/></path>
-   <path class="wave" style="opacity:.35" d="M-80,284 q20,-4 40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0 t40,0"><animateTransform attributeName="transform" type="translate" values="0 0;40 0" dur="7s" repeatCount="indefinite"/></path>
-   <g class="anim"><animateMotion dur="60s" repeatCount="indefinite" path="M-160,250 L1760,250"/>
-    <g class="ln" style="fill:var(--paper)"><path d="M-60,0 L56,0 Q64,0 60,-6 L50,-16 L-52,-16 Z"/><path d="M-40,-16 L-40,-30 L34,-30 L34,-16 M-30,-30 L-30,-38 L-8,-38 L-8,-30 M10,-30 L10,-36 L18,-36 L18,-30"/><path class="red" d="M-58,-4 L58,-4"/></g>
-   </g>
-  </g>
- </svg>
+</nav>
+
+<header class="hero">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="wrap hero-inner">
+    <p class="eyebrow">R_LTCLED · Vrije Universiteit Amsterdam · Faculty of Law · Period 3, 2027</p>
+    <h1><small>Foundations</small>Law &amp; Technology &amp; <span class="acc">Economics</span></h1>
+    <p class="lede">Engineers build digital markets, economists explain them, and lawyers regulate them. This course follows one law, the EU’s Digital Markets Act, through all three disciplines, on an island that has just declared independence.</p>
+    <p class="question"><span>“What must be true for this rule to work?”</span></p>
+    <p class="status"><i class="pulse" aria-hidden="true"></i><span>Nine sessions over three weeks · Course manual</span></p>
+  </div>
+  <p class="hint" id="hint" aria-hidden="true">Click the sea to set sail</p>
 </header>
 
-<div class="layout">
- <nav class="toc" aria-label="Contents">
-  <p>Contents</p>
-  <a href="#why">Why this course</a>
-  <a href="#method">The method</a>
-  <a href="#texel">The Texel case</a>
-  <a href="#schedule">Schedule</a>
-  <a href="#sessions">Session by session</a>
-  <a href="#lab">The lab</a>
-  <a href="#toolboxes">Two toolboxes</a>
-  <a href="#assessment">Assessment</a>
-  <a href="#rules">Rules of the room</a>
-  <a href="#readings">Readings</a>
- </nav>
-
- <main>
-  <section id="why">
-   <h2><small>01 · Why this course</small>Two fields that rarely talk to each other</h2>
-   <p class="lead">Law and technology asks how law regulates technologies. Law and economics asks how law regulates markets. Digital markets sit on both sides at once, and you cannot judge a rule about them without knowing how the technology is built and how its market works.</p>
-   <p>This course joins the two fields, with one legal text as the main case: the EU’s <a href="https://eur-lex.europa.eu/eli/reg/2022/1925/oj">Digital Markets Act</a> (DMA), which imposes special duties on the largest digital platforms, the “gatekeepers”. We read it as lawyers, explain it as economists, and ask what it does once it applies. No background in economics or computer science is needed.</p>
-   <p>The course is built around games. Most sessions run two or three of them, followed by a short explanation of what they show. You learn the concepts by using them, then meet them again in every later session.</p>
-  </section>
-
-  <section id="method">
-   <h2><small>02 · The method</small>Every rule is a hypothesis</h2>
-   <p>A rule rests on assumptions about how technology and markets will evolve. Most of those assumptions are never written down, so nobody checks them until they fail. The question you will practise for three weeks is this one:</p>
-   <p class="q">What must be true for this rule to work?</p>
-   <p>You answer it on the <strong>hypothesis card</strong>: one page, six lines. We fill one in at the end of each lecture, your team defends one in each seminar, and the exam asks for one.</p>
-   <div class="card">
-    <div><b>01</b><span>The rule</span><p>What it requires and who it targets, as opposed to what its preamble says it wants.</p></div>
-    <div><b>02</b><span>Technology</span><p>What it assumes about how the technology works and will change.</p></div>
-    <div><b>03</b><span>Market</span><p>What it assumes about firms, prices, entry and users.</p></div>
-    <div><b>04</b><span>Who pays</span><p>Who bears the cost if an assumption turns out to be wrong.</p></div>
-    <div><b>05</b><span>Indicator</span><p>What someone could observe or measure that would show the rule is not working.</p></div>
-    <div><b>06</b><span>Revision</span><p>Who can change the rule, and when.</p></div>
-   </div>
-   <p>Line 03 draws on the first toolbox (why the rule exists). Lines 04 to 06 draw on the second (what the rule does). Both are described <a href="#toolboxes">below</a>.</p>
-  </section>
-
-  <section id="texel">
-   <h2><small>03 · The running case</small>Texel declares independence</h2>
-   <p class="lead">Texel, the largest of the Wadden islands, has declared itself an independent state. Its new legislature must decide what to do about digital gatekeepers, with a regulator of two staff. You will follow this case through the three seminars.</p>
-   <p>The figures below are real. The independence is not.</p>
-   <div class="facts">
-    <div><b>13,958</b><span>residents on 1 January 2026</span></div>
-    <div><b>≈ 1 million</b><span>visitors a year, 95% of whom stay the night</span></div>
-    <div><b>45,000</b><span>tourist beds: the island’s cap, in place since the 1980s</span></div>
-    <div><b>4.28 million</b><span>ferry passengers in 2024/2025</span></div>
-   </div>
-   <h3>An economy that lives on tourism</h3>
-   <ul>
-    <li>Tourism and recreation account for about 48% of the island’s economy directly, and about 23.6% of jobs, against a Dutch average of 6.6%.</li>
-    <li>About 4.5 million tourist nights were spent on the island in 2023 (an estimate derived from the tourist tax).</li>
-    <li>The 45,041 registered beds split into campsite and caravan pitches (18,320), holiday homes (16,016), hotels and pensions (3,532), apartments (2,831), group accommodation (1,787), second homes (1,295), plus bed-and-breakfast and marina beds.</li>
-    <li>The ferry is run by TESO, founded in 1907 by islanders and still held by 3,187 shareholders.</li>
-   </ul>
-   <h3>And a market run by platforms</h3>
-   <ul>
-    <li>Across Europe, online travel agencies take about 30% of hotel bookings, and almost 69% of those go through Booking Holdings (HOTREC, 2026).</li>
-    <li>Booking was designated a gatekeeper under the DMA in 2024. Article 5(3) now bans the “parity clauses” that stopped hotels from offering lower prices on other channels.</li>
-    <li>More than 15,000 hotels are claiming compensation from Booking.com in Amsterdam for commissions they say they overpaid under those clauses (May 2026).</li>
-   </ul>
-   <h3>Three stages, one per seminar</h3>
-   <ol>
-    <li><strong>Should Texel adopt the DMA as it stands?</strong> In 2020 the European Commission promised that the DMA would make digital markets contestable and fair. Test that claim against what has happened since 2023.</li>
-    <li><strong>Can a two-person regulator enforce it?</strong> A gatekeeper files its compliance report; Texel’s hotels complain. Who checks what, with which data?</li>
-    <li><strong>The Texel Digital Markets Act.</strong> If not the DMA, then what? A two-page law, due by five o’clock.</li>
-   </ol>
-   <h3>Teams</h3>
-   <p>In the first session you join one of five teams of three or four, and keep it for the whole course:</p>
-   <div class="wrap"><table>
-    <tr><th>Team</th><th>Who you are</th></tr>
-    <tr><td>Legislators A</td><td>Texel’s new legislature, majority group</td></tr>
-    <tr><td>Legislators B</td><td>Texel’s new legislature, opposition group</td></tr>
-    <tr><td>Gatekeeper</td><td>A platform that runs hotel booking, search and an app store, active on the island</td></tr>
-    <tr><td>Texel businesses</td><td>Hotels, holiday-home owners and campsites</td></tr>
-    <tr><td>Texel start-up</td><td>A young firm building an AI booking agent for the island</td></tr>
-   </table></div>
-   <p>In every seminar, the whole class also acts as Texel’s two-person regulator, and I speak for the European Union.</p>
-  </section>
-
-  <section id="schedule">
-   <h2><small>04 · Schedule</small>Three weeks, nine sessions</h2>
-   <p>Each lecture tests one claim. We take a position on it at the start, play the games, and test it again at the end.</p>
-   <div class="wrap"><table>
-    <tr><th>Week</th><th>Session</th><th>Claim under test, or task</th><th>Date and room</th></tr>
-    <tr><td>1</td><td>Lecture 1</td><td>“Digital markets tip to one winner.”</td><td><mark>to be announced</mark></td></tr>
-    <tr><td>1</td><td>Lecture 2</td><td>“A number can tell who is a gatekeeper.”</td><td><mark>to be announced</mark></td></tr>
-    <tr><td>1</td><td>Seminar 1</td><td>Texel: should the island adopt the DMA?</td><td><mark>to be announced</mark></td></tr>
-    <tr><td>2</td><td>Lecture 3</td><td>“A rule serves the goal written in its preamble.”</td><td><mark>to be announced</mark></td></tr>
-    <tr><td>2</td><td>Lecture 4 · Lab</td><td>“Compliance can be checked.” Bring a laptop.</td><td><mark>to be announced</mark></td></tr>
-    <tr><td>2</td><td>Seminar 2</td><td>Texel: can a two-person regulator enforce it?</td><td><mark>to be announced</mark></td></tr>
-    <tr><td>3</td><td>Lecture 5</td><td>“The DMA’s categories will catch AI.”</td><td><mark>to be announced</mark></td></tr>
-    <tr><td>3</td><td>Lecture 6</td><td>Guest speaker</td><td><mark>to be announced</mark></td></tr>
-    <tr><td>3</td><td>Seminar 3</td><td>The Texel Digital Markets Act</td><td><mark>to be announced</mark></td></tr>
-   </table></div>
-  </section>
-
-  <section id="sessions">
-   <h2><small>05 · Session by session</small>What happens, and what to prepare</h2>
-   <h3>Lecture 1 · Digital markets tip to one winner</h3>
-   <p>We open the Texel case. In the first game, half of you are hotels and half are tourists, and you choose between two booking platforms; watch what happens to the market. In the second, the winning platform raises its commission, and you decide whether to leave. These two games introduce <strong>network effects, multi-sided markets, tipping, switching costs and multi-homing</strong>, the concepts the rest of the course builds on. We end by filling in a first hypothesis card together, on DMA Article 5(3). Teams are formed.</p>
-   <h3>Lecture 2 · A number can tell who is a gatekeeper</h3>
-   <p>You write the test for who should be a gatekeeper before you see the DMA’s answer, then compare. We study Articles 2 and 3: the core platform services, the thresholds, the rebuttal (Art. 3(5)) and designation below the thresholds (Art. 3(8)), with real cases. Concepts: <strong>rules against standards, Goodhart’s law, threshold effects</strong>.</p>
-   <h3>Seminar 1 · Should Texel adopt the DMA?</h3>
-   <p>Each team presents for six minutes, then answers six minutes of questions, each aimed at one line of its hypothesis card.</p>
-   <ul>
-    <li><strong>Legislators A</strong> propose to adopt the DMA as it stands. <strong>Legislators B</strong> oppose, or propose changes.</li>
-    <li><strong>Gatekeeper</strong>, <strong>Texel businesses</strong> and <strong>Texel start-up</strong> each bring evidence on what the DMA has changed since 2023, from their side.</li>
-   </ul>
-   <h3>Lecture 3 · A rule serves the goal written in its preamble</h3>
-   <p>The DMA’s obligations (Articles 5 to 7), one at a time, with the April 2025 decisions against Apple (anti-steering) and Meta (“pay or consent”). Games: a strategy game in which the regulator chooses which business strategies to ban, a ranking game on self-preferencing, and “price the rule”, in which you estimate what one obligation costs firms of different sizes. Concepts: <strong>regulatory capture, raising rivals’ costs, error costs, compliance costs</strong>.</p>
-   <h3>Lecture 4 · Lab: compliance can be checked</h3>
-   <p>See <a href="#lab">the lab</a> below. Bring a charged laptop.</p>
-   <h3>Seminar 2 · Can a two-person regulator enforce it?</h3>
-   <ul>
-    <li><strong>Gatekeeper</strong> presents its compliance report.</li>
-    <li><strong>Texel businesses</strong> and <strong>Texel start-up</strong> file complaints.</li>
-    <li><strong>Legislators A and B</strong> propose how the regulator should proceed, one favouring persuasion, the other sanctions.</li>
-    <li>The class, as regulator, says what two staff could check, using the lab’s findings.</li>
-   </ul>
-   <h3>Lecture 5 · The DMA’s categories will catch AI</h3>
-   <p>Should AI assistants and agents be covered by the DMA, and under which category? You sort real AI services into the DMA’s categories, then play a simulation of an AI shopping agent. Concepts: <strong>disruption, increasing returns in AI, regulating by category, the Brussels effect</strong>.</p>
-   <h3>Lecture 6 · Guest speaker</h3>
-   <p><mark>Speaker to be announced.</mark> The guest reacts to your Texel drafts, so bring them.</p>
-   <h3>Seminar 3 · The Texel Digital Markets Act</h3>
-   <ul>
-    <li><strong>Legislators A</strong> table a two-page law that keeps the DMA’s thresholds. <strong>Legislators B</strong> table one with another trigger. Label each provision “rule” or “standard”.</li>
-    <li><strong>Gatekeeper</strong> says what each draft would cost it, per year.</li>
-    <li><strong>Texel businesses</strong> and <strong>Texel start-up</strong> say what each draft would cost and bring them.</li>
-    <li>Then three tests: could two staff enforce it, which draft hands the gatekeeper a benefit, and a vote of the room.</li>
-   </ul>
-  </section>
-
-  <section id="lab">
-   <h2><small>06 · The lab</small>We build a digital brain, together</h2>
-   <p class="lead">Lecture 4 is a workshop. Together, we turn a set of DMA documents into a “digital brain”: a map of linked notes in which every decision, obligation, gatekeeper and argument is connected to the others, so that patterns appear that no one could see by reading the documents one by one.</p>
-   <ul>
-    <li><strong>The documents.</strong> DMA decisions and a gatekeeper’s compliance report under Article 11.</li>
-    <li><strong>The tools.</strong> Microsoft Copilot, available to you through the VU licence. Other AI models are allowed; using different ones is the point.</li>
-    <li><strong>The comparison.</strong> Teams build the same map with different tools and instructions. We then compare the results: what each found, what each missed, and what each invented. You will see how far you can trust each tool, and how to check it.</li>
-    <li><strong>The use.</strong> Your findings feed Seminar 2: what can a regulator verify in a compliance report, and what can it not?</li>
-   </ul>
-   <p class="src">The method is described in Schrepel, <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6594359">“The Digital Brain: Graph-Native Discovery in Legal and Regulatory Corpora”</a> (2026). Reading it is optional.</p>
-  </section>
-
-  <section id="toolboxes">
-   <h2><small>07 · Two toolboxes</small>Why a rule exists, and what it does</h2>
-   <p>“Economics” in the course title has two uses. The first explains why a rule exists. The second asks what the rule does once it applies, which is the law and economics question. Each concept is introduced in class when a game or a team raises it, then used again in later sessions.</p>
-   <h3>Toolbox 1 · Why the DMA exists</h3>
-   <div class="wrap"><table>
-    <tr><th>Concept</th><th>What it explains</th><th>Where it lands in the DMA</th></tr>
-    <tr><td>Network effects and tipping</td><td>Why a market can end with one winner, decided early</td><td>The thresholds, Art. 3</td></tr>
-    <tr><td>Multi-sided markets</td><td>Why both end users and business users count</td><td>45 million end users and 10,000 business users, Art. 3(2)</td></tr>
-    <tr><td>Switching costs, lock-in, multi-homing</td><td>Why users do not leave, or use several platforms at once</td><td>Parity clauses, Art. 5(3); data portability, Art. 6(9) and 6(10); choice screens, Art. 6(3)</td></tr>
-    <tr><td>Vertical integration</td><td>Why a platform favours its own products</td><td>Self-preferencing, Art. 6(5); anti-steering, Art. 5(4)</td></tr>
-    <tr><td>Complements and data</td><td>Why access and data combination matter</td><td>Interoperability, Art. 6(7); data combination, Art. 5(2)</td></tr>
-   </table></div>
-   <h3>Toolbox 2 · What the DMA does</h3>
-   <div class="wrap"><table>
-    <tr><th>Tool</th><th>The question it asks</th></tr>
-    <tr><td>Market failure against government failure</td><td>Is the cure worse than the disease? Regulators lack information and can be captured.</td></tr>
-    <tr><td>Rules against standards</td><td>Is a clear rule cheaper overall than a case-by-case test?</td></tr>
-    <tr><td>Goodhart’s law</td><td>What happens when a measure, such as a user threshold, becomes a target?</td></tr>
-    <tr><td>Error costs</td><td>Which mistake costs more: banning a good practice, or allowing a bad one?</td></tr>
-    <tr><td>Raising rivals’ costs</td><td>Can a firm gain from a rule that raises its own costs, if it raises its rivals’ more?</td></tr>
-    <tr><td>Compliance costs</td><td>What does compliance cost firms and the regulator, and who pays in the end?</td></tr>
-    <tr><td>Unintended consequences</td><td>How do firms change their behaviour to avoid a rule, and what does that do to innovation?</td></tr>
-    <tr><td>Responsive regulation</td><td>When should a regulator persuade, and when should it punish?</td></tr>
-    <tr><td>Regulating over time and across borders</td><td>Does a rule written for today’s technology fit tomorrow’s? Does it spread to other countries?</td></tr>
-   </table></div>
-  </section>
-
-  <section id="assessment">
-   <h2><small>08 · Assessment</small>Two grades</h2>
-   <div class="wrap"><table>
-    <tr><th>Component</th><th>Weight</th><th>What it is</th></tr>
-    <tr><td>In-class pleadings</td><td>30%</td><td>Three seminar presentations by your team, one per stage of the Texel case. Every member of a team receives the same grade.</td></tr>
-    <tr><td>Final exam</td><td>70%</td><td>An individual case study on a rule you have not seen in class. You fill in its hypothesis card and argue each line with the law, the economics of the market it targets, and its likely consequences. <mark>Format, date and duration to be announced.</mark></td></tr>
-   </table></div>
-   <h3>How the seminars are graded</h3>
-   <div class="wrap"><table>
-    <tr><th>Criterion</th><th>What I look for</th></tr>
-    <tr><td>Law</td><td>The provisions are identified and applied correctly to the Texel case.</td></tr>
-    <tr><td>Why the rule exists</td><td>The economics of the market is explained with at least one concept from Toolbox 1.</td></tr>
-    <tr><td>What the rule does</td><td>Consequences are assessed with at least one tool from Toolbox 2, including who pays.</td></tr>
-    <tr><td>Hypothesis card</td><td>Each of the six lines is filled in, and line 05 names something that could actually be observed.</td></tr>
-    <tr><td>Answers</td><td>How the team answers the questions aimed at its card. A team that changes its position for a good reason is rewarded, not penalised.</td></tr>
-   </table></div>
-   <p>Presentations last six minutes, followed by about six minutes of questions. Use any tools you like to prepare, including AI; say in one line on your card which ones you used.</p>
-  </section>
-
-  <section id="rules">
-   <h2><small>09 · Rules of the room</small>Laptops closed</h2>
-   <div class="rule">
-    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="6" width="18" height="12" rx="1.5" fill="none" stroke="#fff" stroke-width="1.4"/><path d="M2 21h22" stroke="#fff" stroke-width="1.4"/><path d="M3 3l20 20" stroke="#e0574d" stroke-width="1.6"/></svg>
-    <p style="margin:0"><b>No laptops, tablets or phones in lectures and seminars.</b> The one exception is Lecture 4, the lab, where a laptop is required. The games need your attention, and the discussions are better without screens.</p>
-   </div>
-   <ul>
-    <li>Come to every session: the games and seminars cannot be made up later.</li>
-    <li>Bring a printed or handwritten hypothesis card to each seminar.</li>
-    <li>Slides and the transcript of each lecture are shared after class.</li>
-   </ul>
-  </section>
-
-  <section id="readings">
-   <h2><small>10 · Readings</small>Short, and optional beyond the DMA</h2>
-   <p>Before each session, read the DMA provisions listed. Everything else is optional, for those who want to go further. Links are on Canvas.</p>
-   <div class="wrap"><table>
-    <tr><th>Session</th><th>Required</th><th>To go further</th></tr>
-    <tr><td>Lecture 1</td><td>DMA, Recitals 1 to 13; Art. 5(3)</td><td>Crémer, de Montjoye &amp; Schweitzer, <i>Competition Policy for the Digital Era</i>, report for the European Commission (2019), ch. 2; Katz &amp; Shapiro, <i>American Economic Review</i> (1985); Rochet &amp; Tirole, <i>Journal of the European Economic Association</i> (2003)</td></tr>
-    <tr><td>Lecture 2</td><td>DMA, Art. 2 and 3</td><td>Kaplow, “Rules versus Standards: An Economic Analysis”, <i>Duke Law Journal</i> (1992); Garicano, Lelarge &amp; Van Reenen, <i>American Economic Review</i> (2016)</td></tr>
-    <tr><td>Lecture 3</td><td>DMA, Art. 5 to 7</td><td>Stigler, “The Theory of Economic Regulation”, <i>Bell Journal of Economics</i> (1971); Salop &amp; Scheffman, “Raising Rivals’ Costs”, <i>American Economic Review</i> (1983); Easterbrook, “The Limits of Antitrust”, <i>Texas Law Review</i> (1984)</td></tr>
-    <tr><td>Lecture 4</td><td>DMA, Art. 8, 11 and 29</td><td>Schrepel, “The Digital Brain” (2026)</td></tr>
-    <tr><td>Lecture 5</td><td>DMA, Art. 2(2) (list of core platform services)</td><td>Schrepel, <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6961084">“The Taxonomy Trap: AI Paradigm Shifts and the DMA”</a> (2026); Bradford, <i>The Brussels Effect</i> (2020)</td></tr>
-    <tr><td>Seminars</td><td>The Texel documents released on Canvas before each seminar</td><td>Ayres &amp; Braithwaite, <i>Responsive Regulation</i> (1992)</td></tr>
-   </table></div>
-   <h3>Sources for the Texel figures</h3>
-   <ul class="src">
-    <li>Population: CBS, via <a href="https://allecijfers.nl/gemeente/texel/">AlleCijfers</a> (1 January 2026).</li>
-    <li>Visitors, nights, beds, economy: Gemeente Texel, <a href="https://texel.nl/wp-content/uploads/2025/01/Waardevol-toerisme-Texel-definitief.pdf"><i>Waardevol toerisme Texel</i></a> (December 2024).</li>
-    <li>Ferry: <a href="https://www.teso.nl/documents/112/TESO_jaarverslag_2024-2025_web.pdf">TESO annual report 2024/2025</a>.</li>
-    <li>Hotel distribution in Europe: HOTREC, European Hotel Distribution Study, reported by <a href="https://www.phocuswire.com/news/distribution/hotel-direct-ota-distribution-europe-hotrec">PhocusWire</a>.</li>
-    <li>Hotels’ claim against Booking.com: <a href="https://nltimes.nl/2026/05/07/part-bookingcom-records-seized-15000-hotels-claim-overpaid-commissions">NL Times</a> (7 May 2026).</li>
-   </ul>
-  </section>
- </main>
+<div class="wrap">
+  <div class="facts">
+    <div class="fact"><span class="eyebrow">When</span><b>Period 3, January 2027</b><small>Three weeks, nine sessions. Dates and times <span class="tba">to be announced</span></small></div>
+    <div class="fact"><span class="eyebrow">Where</span><b>VU Amsterdam</b><small>Rooms <span class="tba">to be announced</span>. Lecture 4 needs a room with power sockets.</small></div>
+    <div class="fact"><span class="eyebrow">Credit</span><b>6 EC · R_LTCLED</b><small>Master’s course, Faculty of Law. No background in economics or computer science needed.</small></div>
+    <div class="fact"><span class="eyebrow">Instructor</span><b>dr. Thibault Schrepel</b><small>Coordinator and teacher · <a href="mailto:t.schrepel@vu.nl">t.schrepel@vu.nl</a></small></div>
+  </div>
 </div>
 
-<footer>
- <span><b>×××</b>Foundations: Law &amp; Technology &amp; Economics · R_LTCLED · Vrije Universiteit Amsterdam</span>
- <span>Thibault Schrepel · Course manual, Period 3, 2027</span>
+<div class="ticker" role="marquee" aria-label="Key points">
+  <div class="ticker-track">
+    <p><span>What must be true for this rule to work?</span><span>Week 1 · Markets and thresholds</span><span>Week 2 · Obligations and enforcement</span><span>Week 3 · AI and the Texel Digital Markets Act</span><span>Laptops closed, except in the lab</span><span>Chatham House Rule applies to the whole course</span><span>Final exam · date to be announced</span></p>
+    <p aria-hidden="true"><span>What must be true for this rule to work?</span><span>Week 1 · Markets and thresholds</span><span>Week 2 · Obligations and enforcement</span><span>Week 3 · AI and the Texel Digital Markets Act</span><span>Laptops closed, except in the lab</span><span>Chatham House Rule applies to the whole course</span><span>Final exam · date to be announced</span></p>
+  </div>
+</div>
+
+<main>
+<section class="block">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The course in six sentences</p>
+      <h2>One claim per session</h2>
+      <p>Each lecture opens with a claim. We take a position on it, play the games, and test it again at the end. Most claims turn out to be true only under conditions, and the conditions are what you learn.</p>
+    </div>
+    <div class="theses">
+      <div class="thesis c1"><span class="meta">Lecture 1 · Markets</span><blockquote>“Digital markets tip to one winner.”</blockquote></div>
+      <div class="thesis c1"><span class="meta">Lecture 2 · Thresholds</span><blockquote>“A number can tell who is a gatekeeper.”</blockquote></div>
+      <div class="thesis c2"><span class="meta">Lecture 3 · Obligations</span><blockquote>“A rule serves the goal written in its preamble.”</blockquote></div>
+      <div class="thesis c2"><span class="meta">Lecture 4 · Lab</span><blockquote>“Compliance can be checked.”</blockquote></div>
+      <div class="thesis c3"><span class="meta">Lecture 5 · AI</span><blockquote>“The DMA’s categories will catch AI.”</blockquote></div>
+      <div class="thesis c4"><span class="meta">The whole course</span><blockquote>“Every rule is a hypothesis about how technology and markets will evolve together.”</blockquote></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="schedule" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Schedule</p>
+      <h2>Nine stops, three weeks</h2>
+      <p>Each week has two lectures and one seminar. Seminars are where your team argues the Texel case.</p>
+    </div>
+    <div class="route-wrap">
+      <div class="weeks" aria-hidden="true"><span style="--c:var(--sea)">Week 1 · Markets and thresholds</span><span style="--c:var(--beacon)">Week 2 · Obligations and enforcement</span><span style="--c:var(--marram)">Week 3 · AI and the Texel Act</span><span style="--c:var(--sand)">Exam</span></div>
+      <div class="ferry" aria-hidden="true"></div>
+      <ol class="route">
+        <li class="stop"><span class="dot" style="--c:var(--sea)">L1</span><span class="when"><span class="tba">date</span></span><a class="what" href="#l1">Digital markets tip</a></li>
+        <li class="stop"><span class="dot" style="--c:var(--sea)">L2</span><span class="when"><span class="tba">date</span></span><a class="what" href="#l2">Who is a gatekeeper</a></li>
+        <li class="stop"><span class="dot" style="--c:var(--sea)">S1</span><span class="when"><span class="tba">date</span></span><a class="what" href="#s1">Texel: adopt the DMA?</a></li>
+        <li class="stop"><span class="dot" style="--c:var(--beacon)">L3</span><span class="when"><span class="tba">date</span></span><a class="what" href="#l3">The obligations</a></li>
+        <li class="stop"><span class="dot" style="--c:var(--beacon)">L4</span><span class="when"><span class="tba">date</span></span><a class="what" href="#l4">Lab: digital brain</a></li>
+        <li class="stop"><span class="dot" style="--c:var(--beacon)">S2</span><span class="when"><span class="tba">date</span></span><a class="what" href="#s2">Texel: enforce it?</a></li>
+        <li class="stop"><span class="dot" style="--c:var(--marram)">L5</span><span class="when"><span class="tba">date</span></span><a class="what" href="#l5">The DMA and AI</a></li>
+        <li class="stop"><span class="dot" style="--c:var(--marram)">L6</span><span class="when"><span class="tba">date</span></span><a class="what" href="#l6">Guest speaker</a></li>
+        <li class="stop"><span class="dot" style="--c:var(--marram)">S3</span><span class="when"><span class="tba">date</span></span><a class="what" href="#s3">The Texel Act</a></li>
+        <li class="stop minor"><span class="dot"></span><span class="when"><span class="tba">date</span></span><a class="what" href="#grading">Final exam</a></li>
+      </ol>
+      <p class="route-note">Laptops, tablets and phones stay away in every session except Lecture 4, marked <span class="tag c2" style="margin-left:0">laptops out</span>. Bring paper and a pen. Complete the readings before each session, as the games assume you have.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="texel" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The running case</p>
+      <h2>Texel declares independence</h2>
+      <p>Texel, the largest of the Wadden islands, has declared itself an independent state. Its new legislature must decide what to do about digital gatekeepers, with a regulator of two staff. The figures below are real. The independence is not.</p>
+    </div>
+    <div class="island">
+      <div><b class="tabnum">13,958</b><span>residents on 1 January 2026</span></div>
+      <div><b>≈ 1 million</b><span>visitors a year, 95% of whom stay the night</span></div>
+      <div><b class="tabnum">45,000</b><span>tourist beds, the island’s cap since the 1980s</span></div>
+      <div><b>4.28 million</b><span>ferry passengers in 2024/2025</span></div>
+    </div>
+    <div class="two" style="margin-top:1.4rem">
+      <div class="panel">
+        <p class="eyebrow">An economy that lives on tourism</p>
+        <ul>
+          <li>Tourism and recreation account directly for about 48% of the island’s economy and 23.6% of its jobs. The Dutch average is 6.6%.</li>
+          <li>About 4.5 million tourist nights were spent on the island in 2023, an estimate derived from the tourist tax.</li>
+          <li>The 45,041 registered beds are campsite and caravan pitches (18,320), holiday homes (16,016), hotels and pensions (3,532), apartments (2,831), group accommodation (1,787) and second homes (1,295), plus bed-and-breakfast and marina beds.</li>
+          <li>The ferry is run by TESO, founded by islanders in 1907 and still held by 3,187 shareholders.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <p class="eyebrow">And a market run by platforms</p>
+        <ul>
+          <li>Across Europe, online travel agencies take about 30% of hotel bookings, and almost 69% of those go through Booking Holdings (HOTREC, 2026).</li>
+          <li>The European Commission designated Booking as a gatekeeper on 13 May 2024. Since 14 November 2024, Article 5(3) of the DMA has barred it from the “parity clauses” that stopped hotels offering lower prices on other channels.</li>
+          <li>More than 15,000 hotels are claiming compensation from Booking.com before a court in Amsterdam for commissions they say they overpaid under those clauses (May 2026).</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="eyebrow" style="margin:2.4rem 0 1rem">Three stages, one per seminar</h3>
+    <div class="stages">
+      <div class="stage" style="--c:var(--sea)"><span class="label">Seminar 1</span><h3>Should Texel adopt the DMA as it stands?</h3><p>In 2020 the European Commission promised that the DMA would make digital markets contestable and fair. Test that promise against what has happened since 2023.</p></div>
+      <div class="stage" style="--c:var(--beacon)"><span class="label">Seminar 2</span><h3>Can a two-person regulator enforce it?</h3><p>A gatekeeper files its compliance report and Texel’s hotels complain. Who checks what, with which data?</p></div>
+      <div class="stage" style="--c:var(--marram)"><span class="label">Seminar 3</span><h3>The Texel Digital Markets Act</h3><p>If not the DMA, then what? A two-page law, due by five o’clock.</p></div>
+    </div>
+
+    <h3 class="eyebrow" style="margin:2.4rem 0 1rem">Five teams, kept for the whole course</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Team</th><th>Who you are</th></tr></thead>
+        <tbody>
+          <tr><td>Legislators A</td><td>Texel’s new legislature, majority group</td></tr>
+          <tr><td>Legislators B</td><td>Texel’s new legislature, opposition group</td></tr>
+          <tr><td>Gatekeeper</td><td>A platform that runs hotel booking, search and an app store, active on the island</td></tr>
+          <tr><td>Texel businesses</td><td>Hotels, holiday-home owners and campsites</td></tr>
+          <tr><td>Texel start-up</td><td>A young firm building an AI booking agent for the island</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="route-note">Teams of three or four are formed in Lecture 1. In every seminar, the whole class also acts as Texel’s two-person regulator, and the instructor speaks for the European Union.</p>
+  </div>
+</section>
+
+<section class="block" id="sessions" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Session by session</p>
+      <h2>What happens, and what to prepare</h2>
+      <p>For each session you will find the claim under test, what we do in class, what to read, and five self-check questions. Tick a question when you can answer it from memory. Your ticks stay in this browser only.</p>
+    </div>
+
+    <!-- WEEK 1 -->
+    <article class="session" id="week1">
+      <div class="session-head"><span class="dot" style="--c:var(--sea)">1</span><h3>Week 1 · Markets and thresholds</h3><span class="meta">Lecture 1, Lecture 2 and Seminar 1 · dates and rooms <span class="tba">to be announced</span></span></div>
+
+      <div class="part c1" id="l1">
+        <div class="col">
+          <h4>Lecture 1 · How digital markets work</h4>
+          <div class="bet"><span class="label">The claim under test</span><p>“Digital markets tip to one winner.”</p></div>
+          <p>We open the Texel case. The two games introduce network effects, multi-sided markets, tipping, switching costs and multi-homing, the concepts the rest of the course builds on. We frame the course around one question, whether a market failure justifies a rule that may itself fail, and end by filling in a first hypothesis card together, on Article 5(3) of the DMA. Teams are formed.</p>
+          <div class="game"><p><b>Game 1 · Where do Texel’s hotels list?</b><span class="tag">25 min</span></p><p>Half of you are hotels, half are tourists, and each chooses between two booking platforms, round after round. Watch what happens to the market.</p></div>
+          <div class="game"><p><b>Game 2 · Leave if you can</b><span class="tag">20 min</span></p><p>The winning platform raises its commission. Each hotel decides whether to leave, stay, or list on both.</p></div>
+          <div class="fact-box"><span class="label">The concepts return</span><span>Network effects explain the thresholds of <b>Art. 3</b> (Lecture 2). Multi-sided markets explain why the DMA counts both end users and business users. Switching costs explain parity clauses, data portability and choice screens (<b>Art. 5(3), 6(3), 6(9)</b>). All of them come back in the seminars.</span></div>
+        </div>
+        <div class="col">
+          <div><p class="label">Required</p>
+            <ul class="reads">
+              <li>Digital Markets Act, <a href="https://eur-lex.europa.eu/eli/reg/2022/1925/oj" target="_blank" rel="noopener">Regulation (EU) 2022/1925</a>, Recitals 1 to 13 and Article 5(3). <span class="src">Official Journal L 265, 12.10.2022</span></li>
+              <li>Michael Mauboussin (2024), <a href="https://bit.ly/3PianOI" target="_blank" rel="noopener">“Increasing Returns: Identifying Forms of Increasing Returns and What Drives Them”</a>. <span class="src">Morgan Stanley Counterpoint Global</span></li>
+            </ul></div>
+          <div><p class="label">Optional</p>
+            <ul class="reads opt">
+              <li>Jacques Crémer, Yves-Alexandre de Montjoye &amp; Heike Schweitzer (2019), <a href="https://op.europa.eu/en/publication-detail/-/publication/21dc175c-7b76-11e9-9f05-01aa75ed71a1/language-en" target="_blank" rel="noopener"><i>Competition Policy for the Digital Era</i></a>, chapter 2. <span class="src">Report for the European Commission</span></li>
+              <li>Michael L. Katz &amp; Carl Shapiro (1985), “Network Externalities, Competition, and Compatibility”. <span class="src">American Economic Review 75(3): 424-440</span></li>
+              <li>Jean-Charles Rochet &amp; Jean Tirole (2003), <a href="https://doi.org/10.1162/154247603322493212" target="_blank" rel="noopener">“Platform Competition in Two-Sided Markets”</a>. <span class="src">Journal of the European Economic Association 1(4): 990-1029</span></li>
+              <li>Thibault Schrepel (2024), <a href="https://bit.ly/46LBYyU" target="_blank" rel="noopener">“The Evolution of Economies, Technologies, and Other Institutions: Exploring W. Brian Arthur’s Insights”</a>. <span class="src">Journal of Institutional Economics</span></li>
+            </ul></div>
+          <div class="checks" data-session="l1">
+            <div class="progress"><span class="label">Self-check</span><span class="bar"><i></i></span><span class="count tabnum">0/5</span></div>
+            <label><input type="checkbox" id="l1-1"><span>Why can a market with network effects end with one winner that is not the best product?</span></label>
+            <label><input type="checkbox" id="l1-2"><span>What makes a market multi-sided, and who are the sides on Texel?</span></label>
+            <label><input type="checkbox" id="l1-3"><span>What did a hotel lose in Game 2 when it tried to leave the platform?</span></label>
+            <label><input type="checkbox" id="l1-4"><span>Why does multi-homing slow down tipping?</span></label>
+            <label><input type="checkbox" id="l1-5"><span>What does Article 5(3) assume hotels will do once parity clauses are banned?</span></label>
+          </div>
+        </div>
+      </div>
+
+      <div class="part c1" id="l2">
+        <div class="col">
+          <h4>Lecture 2 · Who is a gatekeeper</h4>
+          <div class="bet"><span class="label">The claim under test</span><p>“A number can tell who is a gatekeeper.”</p></div>
+          <p>We study Articles 2 and 3 of the DMA: the core platform services, the quantitative thresholds, the rebuttal of the presumption (Art. 3(5)) and designation below the thresholds (Art. 3(8)), with the cases the Commission has decided. Concepts: rules against standards, Goodhart’s law, threshold effects.</p>
+          <div class="game"><p><b>Game 1 · Code the law</b><span class="tag">25 min</span></p><p>Each team writes the test for who should be a gatekeeper before seeing the DMA’s answer. We then compare the tests with Article 3.</p></div>
+          <div class="game"><p><b>Game 2 · Stay below the line</b><span class="tag">20 min</span></p><p>You run a platform that is growing toward the thresholds. Choose your next move.</p></div>
+          <div class="fact-box"><span class="label">Article 3(2) in numbers</span><span><b>€7.5 billion</b> annual turnover in the EEA in each of the last three years, or <b>€75 billion</b> market capitalisation, and a core platform service in at least three Member States.</span><span><b>45 million</b> monthly active end users and <b>10,000</b> yearly active business users in the EU, in each of the last three years.</span><span>Seven gatekeepers designated so far: Alphabet, Amazon, Apple, ByteDance, Meta, Microsoft (2023) and Booking (2024).</span></div>
+        </div>
+        <div class="col">
+          <div><p class="label">Required</p>
+            <ul class="reads">
+              <li>Digital Markets Act, <a href="https://eur-lex.europa.eu/eli/reg/2022/1925/oj" target="_blank" rel="noopener">Articles 2 and 3</a>.</li>
+              <li>European Commission (2024), <a href="https://digital-markets-act.ec.europa.eu/commission-designates-booking-gatekeeper-and-opens-market-investigation-x-2024-05-13_en" target="_blank" rel="noopener">“Commission designates Booking as a gatekeeper and opens a market investigation into X”</a>. <span class="src">Press release, 13 May 2024</span></li>
+            </ul></div>
+          <div><p class="label">Optional</p>
+            <ul class="reads opt">
+              <li>Louis Kaplow (1992), “Rules versus Standards: An Economic Analysis”. <span class="src">Duke Law Journal 42(3): 557-629</span></li>
+              <li>Luis Garicano, Claire Lelarge &amp; John Van Reenen (2016), <a href="https://doi.org/10.1257/aer.20130232" target="_blank" rel="noopener">“Firm Size Distortions and the Productivity Distribution: Evidence from France”</a>. <span class="src">American Economic Review 106(11): 3439-3479</span></li>
+              <li>Marilyn Strathern (1997), “‘Improving ratings’: audit in the British University system”. <span class="src">European Review 5(3): 305-321. The source of the common version of Goodhart’s law</span></li>
+            </ul></div>
+          <div class="checks" data-session="l2">
+            <div class="progress"><span class="label">Self-check</span><span class="bar"><i></i></span><span class="count tabnum">0/5</span></div>
+            <label><input type="checkbox" id="l2-1"><span>What are the cumulative conditions of Article 3(2)?</span></label>
+            <label><input type="checkbox" id="l2-2"><span>Why might a legislator prefer a number to a case-by-case test?</span></label>
+            <label><input type="checkbox" id="l2-3"><span>What does Goodhart’s law predict for a platform just below 45 million users?</span></label>
+            <label><input type="checkbox" id="l2-4"><span>On what grounds can a firm rebut the presumption under Article 3(5)?</span></label>
+            <label><input type="checkbox" id="l2-5"><span>When can the Commission designate a firm that does not meet the thresholds?</span></label>
+          </div>
+        </div>
+      </div>
+
+      <div class="part c1" id="s1">
+        <div class="col">
+          <h4>Seminar 1 · Should Texel adopt the DMA?</h4>
+          <div class="bet"><span class="label">The task</span><p>Adopt the DMA as it stands, change it, or reject it.</p></div>
+          <p>Each team presents for six minutes, then answers six minutes of questions, each aimed at one line of its hypothesis card.</p>
+          <ul class="roles">
+            <li><b>Legislators A</b> propose to adopt the DMA as it stands.</li>
+            <li><b>Legislators B</b> oppose, or propose changes.</li>
+            <li><b>Gatekeeper</b>, <b>Texel businesses</b> and <b>Texel start-up</b> each bring evidence, from their side, on what the DMA has changed since 2023.</li>
+            <li><b>The class</b>, as Texel’s regulator, asks the questions.</li>
+          </ul>
+          <div class="fact-box"><span class="label">The promise to test</span><span>Article 1(1): the DMA aims to ensure “contestable and fair markets in the digital sector across the Union where gatekeepers are present”.</span></div>
+        </div>
+        <div class="col">
+          <div><p class="label">Required</p>
+            <ul class="reads">
+              <li>The Texel documents released on Canvas before the seminar.</li>
+              <li>Digital Markets Act, <a href="https://eur-lex.europa.eu/eli/reg/2022/1925/oj" target="_blank" rel="noopener">Article 1</a>, and the provisions your team relies on.</li>
+            </ul></div>
+          <div><p class="label">Optional</p>
+            <ul class="reads opt">
+              <li>The <a href="https://digital-markets-act.ec.europa.eu/" target="_blank" rel="noopener">Commission’s DMA website</a>, with its decisions, compliance reports and workshops, by gatekeeper.</li>
+            </ul></div>
+          <div class="checks" data-session="s1">
+            <div class="progress"><span class="label">Before you present</span><span class="bar"><i></i></span><span class="count tabnum">0/4</span></div>
+            <label><input type="checkbox" id="s1-1"><span>All six lines of our card are filled in.</span></label>
+            <label><input type="checkbox" id="s1-2"><span>Line 05 names something someone could observe or measure.</span></label>
+            <label><input type="checkbox" id="s1-3"><span>We have at least one figure on what the DMA has changed since 2023.</span></label>
+            <label><input type="checkbox" id="s1-4"><span>Every member can explain the provisions we rely on.</span></label>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- WEEK 2 -->
+    <article class="session" id="week2">
+      <div class="session-head"><span class="dot" style="--c:var(--beacon)">2</span><h3>Week 2 · Obligations and enforcement</h3><span class="meta">Lecture 3, Lecture 4 and Seminar 2 · dates and rooms <span class="tba">to be announced</span></span></div>
+
+      <div class="part c2" id="l3">
+        <div class="col">
+          <h4>Lecture 3 · What the DMA requires, and what it does</h4>
+          <div class="bet"><span class="label">The claim under test</span><p>“A rule serves the goal written in its preamble.”</p></div>
+          <p>The DMA’s obligations (Articles 5 to 7), one at a time, with the April 2025 decisions against Apple (anti-steering) and Meta (“pay or consent”). Concepts: regulatory capture, raising rivals’ costs, error costs, compliance costs.</p>
+          <div class="game"><p><b>Game 1 · The strategy game</b><span class="tag">25 min</span></p><p>One team is the regulator and chooses which business strategies to ban. The others are firms, and decide which strategies to use and which rules to lobby for.</p></div>
+          <div class="game"><p><b>Game 2 · Rank your own products</b><span class="tag">15 min</span></p><p>You run the platform’s search results. Which hotel goes first, and what does Article 6(5) change?</p></div>
+          <div class="game"><p><b>Game 3 · Price the rule</b><span class="tag">20 min</span></p><p>Estimate what one obligation costs a gatekeeper, a Texel hotel and the start-up, per year. Then ask who pays in the end.</p></div>
+          <div class="fact-box"><span class="label">23 April 2025</span><span>The Commission fined <b>Apple €500 million</b> for preventing app developers from steering users to offers outside the App Store, and <b>Meta €200 million</b> for its “pay or consent” model.</span></div>
+        </div>
+        <div class="col">
+          <div><p class="label">Required</p>
+            <ul class="reads">
+              <li>Digital Markets Act, <a href="https://eur-lex.europa.eu/eli/reg/2022/1925/oj" target="_blank" rel="noopener">Articles 5 to 7</a>.</li>
+              <li>European Commission (2025), <a href="https://digital-markets-act.ec.europa.eu/commission-finds-apple-and-meta-breach-digital-markets-act-2025-04-23_en" target="_blank" rel="noopener">“Commission finds Apple and Meta in breach of the Digital Markets Act”</a>. <span class="src">Press release, 23 April 2025</span></li>
+            </ul></div>
+          <div><p class="label">Optional</p>
+            <ul class="reads opt">
+              <li>George J. Stigler (1971), <a href="https://doi.org/10.2307/3003160" target="_blank" rel="noopener">“The Theory of Economic Regulation”</a>. <span class="src">Bell Journal of Economics and Management Science 2(1): 3-21</span></li>
+              <li>Steven C. Salop &amp; David T. Scheffman (1983), “Raising Rivals’ Costs”. <span class="src">American Economic Review 73(2): 267-271</span></li>
+              <li>Frank H. Easterbrook (1984), “The Limits of Antitrust”. <span class="src">Texas Law Review 63(1): 1-40</span></li>
+              <li>Natalia Moreno Belloso &amp; Nicolas Petit (2023), <a href="https://bit.ly/3WVdT54" target="_blank" rel="noopener">“The EU Digital Markets Act (DMA): A Competition Hand in a Regulatory Glove”</a>. <span class="src">European Law Review</span></li>
+            </ul></div>
+          <div class="checks" data-session="l3">
+            <div class="progress"><span class="label">Self-check</span><span class="bar"><i></i></span><span class="count tabnum">0/5</span></div>
+            <label><input type="checkbox" id="l3-1"><span>Which DMA provisions target self-preferencing and anti-steering?</span></label>
+            <label><input type="checkbox" id="l3-2"><span>What did the Commission find against Apple and against Meta in April 2025?</span></label>
+            <label><input type="checkbox" id="l3-3"><span>How can a large firm gain from a rule that raises its own costs?</span></label>
+            <label><input type="checkbox" id="l3-4"><span>For one obligation, which error costs more: banning a good practice, or allowing a bad one?</span></label>
+            <label><input type="checkbox" id="l3-5"><span>Who bears the compliance costs of an obligation in the end?</span></label>
+          </div>
+        </div>
+      </div>
+
+      <div class="part c2" id="l4">
+        <div class="col">
+          <h4>Lecture 4 · Lab: we build a digital brain, together</h4>
+          <div class="bet"><span class="label">The claim under test</span><p>“Compliance can be checked.”</p></div>
+          <p>A workshop. Together, we turn a set of DMA documents into a “digital brain”: a map of linked notes in which every decision, obligation, gatekeeper and argument is connected to the others, so that patterns appear that no one could see by reading the documents one by one.</p>
+          <p><b>Exercise</b><span class="tag">laptops out · whole session</span><br>Teams build the same map with different tools and instructions. We then compare the results: what each found, what each missed, and what each invented.</p>
+          <div class="fact-box"><span class="label">What you need</span><span><b>Documents.</b> DMA decisions and a gatekeeper’s compliance report under Article 11, on Canvas.</span><span><b>Tools.</b> Microsoft Copilot through the VU licence. Other AI models are allowed, and using different ones is the point.</span><span><b>A charged laptop.</b> This is the only session where devices are allowed.</span></div>
+        </div>
+        <div class="col">
+          <div><p class="label">Required</p>
+            <ul class="reads">
+              <li>Digital Markets Act, <a href="https://eur-lex.europa.eu/eli/reg/2022/1925/oj" target="_blank" rel="noopener">Articles 8, 11 and 29</a>.</li>
+              <li>One gatekeeper’s latest compliance report, from the <a href="https://digital-markets-act.ec.europa.eu/" target="_blank" rel="noopener">Commission’s DMA website</a>. Your team is assigned one on Canvas.</li>
+            </ul></div>
+          <div><p class="label">Optional</p>
+            <ul class="reads opt">
+              <li>Thibault Schrepel (2026), <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6594359" target="_blank" rel="noopener">“The Digital Brain: Graph-Native Discovery in Legal and Regulatory Corpora”</a>. <span class="src">SSRN 6594359</span></li>
+            </ul></div>
+          <div class="checks" data-session="l4">
+            <div class="progress"><span class="label">Self-check</span><span class="bar"><i></i></span><span class="count tabnum">0/5</span></div>
+            <label><input type="checkbox" id="l4-1"><span>What must a gatekeeper describe in its Article 11 report?</span></label>
+            <label><input type="checkbox" id="l4-2"><span>What did your tool find that others missed, and what did it invent?</span></label>
+            <label><input type="checkbox" id="l4-3"><span>How would you check a claim an AI tool makes about a DMA decision?</span></label>
+            <label><input type="checkbox" id="l4-4"><span>Which obligations can be checked from public data alone?</span></label>
+            <label><input type="checkbox" id="l4-5"><span>What could a two-person regulator verify in a compliance report, and what not?</span></label>
+          </div>
+        </div>
+      </div>
+
+      <div class="part c2" id="s2">
+        <div class="col">
+          <h4>Seminar 2 · Can a two-person regulator enforce it?</h4>
+          <div class="bet"><span class="label">The task</span><p>Decide what Texel’s regulator can check, and what it does when a report falls short.</p></div>
+          <ul class="roles">
+            <li><b>Gatekeeper</b> presents its compliance report.</li>
+            <li><b>Texel businesses</b> and <b>Texel start-up</b> file complaints.</li>
+            <li><b>Legislators A and B</b> propose how the regulator should proceed, one favouring persuasion, the other sanctions.</li>
+            <li><b>The class</b>, as regulator, says what two staff could check, using the lab’s findings.</li>
+          </ul>
+          <div class="fact-box"><span class="label">The concept behind the roles</span><span>Responsive regulation, as Ian Ayres and John Braithwaite (1992) describe it, starts with persuasion and escalates to sanctions only when a firm does not cooperate.</span></div>
+        </div>
+        <div class="col">
+          <div><p class="label">Required</p>
+            <ul class="reads">
+              <li>The Texel documents released on Canvas before the seminar.</li>
+              <li>Your notes from the lab.</li>
+            </ul></div>
+          <div><p class="label">Optional</p>
+            <ul class="reads opt">
+              <li>Ian Ayres &amp; John Braithwaite (1992), <i>Responsive Regulation: Transcending the Deregulation Debate</i>. <span class="src">Oxford University Press</span></li>
+            </ul></div>
+          <div class="checks" data-session="s2">
+            <div class="progress"><span class="label">Before you present</span><span class="bar"><i></i></span><span class="count tabnum">0/4</span></div>
+            <label><input type="checkbox" id="s2-1"><span>Our card names who pays if the report is wrong.</span></label>
+            <label><input type="checkbox" id="s2-2"><span>We use at least one finding from the lab.</span></label>
+            <label><input type="checkbox" id="s2-3"><span>We can say what two staff could check in a week.</span></label>
+            <label><input type="checkbox" id="s2-4"><span>Every member can answer a question on line 05.</span></label>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- WEEK 3 -->
+    <article class="session" id="week3">
+      <div class="session-head"><span class="dot" style="--c:var(--marram)">3</span><h3>Week 3 · AI and the Texel Digital Markets Act</h3><span class="meta">Lecture 5, Lecture 6 and Seminar 3 · dates and rooms <span class="tba">to be announced</span></span></div>
+
+      <div class="part c3" id="l5">
+        <div class="col">
+          <h4>Lecture 5 · The DMA and AI</h4>
+          <div class="bet"><span class="label">The claim under test</span><p>“The DMA’s categories will catch AI.”</p></div>
+          <p>Should AI assistants and agents be covered by the DMA, and under which category? Concepts: disruption, increasing returns in AI, regulating by category, the Collingridge dilemma, the Brussels effect.</p>
+          <div class="game"><p><b>Game 1 · Gatekeeper or not</b><span class="tag">20 min</span></p><p>Sort real AI services into the DMA’s ten categories of core platform services. Some will not fit.</p></div>
+          <div class="game"><p><b>Game 2 · The shopping agent</b><span class="tag">25 min</span></p><p>An AI agent books a week on Texel for a family. Which platform does it choose, and who now holds the bottleneck?</p></div>
+          <div class="fact-box"><span class="label">Article 2(2), ten categories</span><span>Online intermediation, search engines, social networks, video-sharing, number-independent messaging, operating systems, web browsers, virtual assistants, cloud computing and online advertising.</span></div>
+        </div>
+        <div class="col">
+          <div><p class="label">Required</p>
+            <ul class="reads">
+              <li>Digital Markets Act, <a href="https://eur-lex.europa.eu/eli/reg/2022/1925/oj" target="_blank" rel="noopener">Article 2(2)</a> and Article 19 (market investigations for new services).</li>
+              <li>Thibault Schrepel (2026), <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6961084" target="_blank" rel="noopener">“The Taxonomy Trap: AI Paradigm Shifts and the DMA”</a>. <span class="src">SSRN 6961084</span></li>
+            </ul></div>
+          <div><p class="label">Optional</p>
+            <ul class="reads opt">
+              <li>Anu Bradford (2020), <i>The Brussels Effect: How the European Union Rules the World</i>. <span class="src">Oxford University Press</span></li>
+              <li>David Collingridge (1980), <i>The Social Control of Technology</i>. <span class="src">Frances Pinter</span></li>
+            </ul></div>
+          <div class="checks" data-session="l5">
+            <div class="progress"><span class="label">Self-check</span><span class="bar"><i></i></span><span class="count tabnum">0/5</span></div>
+            <label><input type="checkbox" id="l5-1"><span>Which categories of Article 2(2) could cover an AI assistant?</span></label>
+            <label><input type="checkbox" id="l5-2"><span>Why do fixed categories struggle with a technology that changes what it is?</span></label>
+            <label><input type="checkbox" id="l5-3"><span>What is the Collingridge dilemma?</span></label>
+            <label><input type="checkbox" id="l5-4"><span>What is the Brussels effect, and does it apply to the DMA?</span></label>
+            <label><input type="checkbox" id="l5-5"><span>Who holds the bottleneck in a market for AI shopping agents?</span></label>
+          </div>
+        </div>
+      </div>
+
+      <div class="part c3" id="l6">
+        <div class="col">
+          <h4>Lecture 6 · Guest speaker</h4>
+          <div class="bet"><span class="label">Speaker</span><p><span class="tba">To be announced</span></p></div>
+          <p>The guest reacts to your Texel drafts before Seminar 3, so bring them. Prepare one question for the guest on each of the two drafts.</p>
+        </div>
+        <div class="col">
+          <div><p class="label">Required</p>
+            <ul class="reads">
+              <li>Your team’s draft of the Texel Digital Markets Act.</li>
+              <li>Reading set by the guest, posted on Canvas <span class="tba">to be announced</span>.</li>
+            </ul></div>
+        </div>
+      </div>
+
+      <div class="part c3" id="s3">
+        <div class="col">
+          <h4>Seminar 3 · The Texel Digital Markets Act</h4>
+          <div class="bet"><span class="label">The task</span><p>Two drafts, two pages each, due by five o’clock.</p></div>
+          <ul class="roles">
+            <li><b>Legislators A</b> table a law that keeps the DMA’s thresholds.</li>
+            <li><b>Legislators B</b> table one with another trigger. Both label each provision “rule” or “standard”.</li>
+            <li><b>Gatekeeper</b> says what each draft would cost it, per year.</li>
+            <li><b>Texel businesses</b> and <b>Texel start-up</b> say which draft they would rather live under, and why.</li>
+          </ul>
+          <div class="fact-box"><span class="label">Three tests, then a vote</span><span><b>Enforcement.</b> Could two staff enforce it?</span><span><b>The Stigler audit.</b> Which draft hands the gatekeeper a benefit?</span><span><b>The vote.</b> The room adopts one draft, or neither.</span></div>
+        </div>
+        <div class="col">
+          <div><p class="label">Required</p>
+            <ul class="reads">
+              <li>The Texel documents released on Canvas before the seminar.</li>
+              <li>Both draft laws, circulated by the legislators the evening before.</li>
+            </ul></div>
+          <div class="checks" data-session="s3">
+            <div class="progress"><span class="label">Before you present</span><span class="bar"><i></i></span><span class="count tabnum">0/4</span></div>
+            <label><input type="checkbox" id="s3-1"><span>Our draft fits on two pages.</span></label>
+            <label><input type="checkbox" id="s3-2"><span>Each provision is labelled “rule” or “standard”.</span></label>
+            <label><input type="checkbox" id="s3-3"><span>We know what our draft costs each team, per year.</span></label>
+            <label><input type="checkbox" id="s3-4"><span>Our card says who can revise the law, and when.</span></label>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="block" id="card" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The tool you keep</p>
+      <h2>The hypothesis card</h2>
+      <p>One page, six lines. We fill one in at the end of each lecture, your team defends one in each seminar, and the exam asks for one. Drafts save in this browser only.</p>
+    </div>
+    <div class="card-grid">
+      <form class="hcard" id="hcard" autocomplete="off">
+        <div class="field"><label for="hc-1"><span class="n">01</span>The rule</label><textarea id="hc-1" placeholder="What it requires and whom it targets, as opposed to what its preamble says it wants."></textarea></div>
+        <div class="field"><label for="hc-2"><span class="n">02</span>What it assumes about the technology</label><textarea id="hc-2" placeholder="What must be true about how the technology works and will change?"></textarea></div>
+        <div class="field"><label for="hc-3"><span class="n">03</span>What it assumes about the market</label><textarea id="hc-3" placeholder="What must be true about firms, prices, entry or users? Use Toolbox 1."></textarea></div>
+        <div class="field"><label for="hc-4"><span class="n">04</span>Who pays if the assumption is wrong</label><textarea id="hc-4" placeholder="Users, business users, entrants, the gatekeeper, the regulator? Use Toolbox 2."></textarea></div>
+        <div class="field"><label for="hc-5"><span class="n">05</span>Which indicator would show it is wrong</label><textarea id="hc-5" placeholder="Something someone could actually observe or measure."></textarea></div>
+        <div class="field"><label for="hc-6"><span class="n">06</span>What triggers revision</label><textarea id="hc-6" placeholder="Who can change the rule, and when?"></textarea></div>
+        <div class="btns"><button type="button" id="hc-copy">Copy card</button><button type="button" class="ghost" id="hc-example">Load the worked example</button><button type="button" class="ghost" id="hc-clear">Clear</button><span class="saved" id="hc-saved" aria-live="polite"></span></div>
+      </form>
+      <aside class="example" aria-labelledby="ex-title">
+        <p class="eyebrow">Worked example, Lecture 1</p>
+        <h3 id="ex-title">DMA, Article 5(3)</h3>
+        <ol>
+          <li>A gatekeeper may not prevent business users from offering the same products at other prices or conditions through other platforms or their own website. Applies to Booking since 14 November 2024.</li>
+          <li>Hotels can list on several channels at low cost, and tourists can compare prices across them.</li>
+          <li>Lower prices on a hotel’s own website pull tourists away from the platform, which limits the commission the platform can charge. The platform cannot punish those hotels in its rankings.</li>
+          <li>If tourists do not compare, hotels keep paying the same commissions, and small hotels without a booking system of their own gain nothing.</li>
+          <li>Commission rates, the share of direct bookings on Texel, price gaps between Booking and hotel websites, and the ranking of hotels that undercut.</li>
+          <li>The Commission can update the obligations by delegated act (Art. 12) and must evaluate the DMA every three years (Art. 53).</li>
+        </ol>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="toolboxes" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The economics you will use</p>
+      <h2>Two toolboxes</h2>
+      <p>“Economics” in the course title has two uses. The first explains why a rule exists. The second asks what the rule does once it applies, which is the law and economics question. Each concept is introduced when a game or a team raises it, then used again in later sessions.</p>
+    </div>
+    <h3 class="eyebrow" style="margin-bottom:1rem">Toolbox 1 · Why the DMA exists</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Concept</th><th>What it explains</th><th>Where it lands in the DMA</th></tr></thead>
+        <tbody>
+          <tr><td>Network effects and tipping</td><td>Why a market can end with one winner, decided early</td><td>The thresholds, Art. 3</td></tr>
+          <tr><td>Multi-sided markets</td><td>Why both end users and business users count</td><td>45 million end users and 10,000 business users, Art. 3(2)</td></tr>
+          <tr><td>Switching costs, lock-in, multi-homing</td><td>Why users do not leave, or use several platforms at once</td><td>Parity clauses, Art. 5(3); data portability, Art. 6(9) and 6(10); choice screens, Art. 6(3)</td></tr>
+          <tr><td>Vertical integration</td><td>Why a platform favours its own products</td><td>Self-preferencing, Art. 6(5); anti-steering, Art. 5(4)</td></tr>
+          <tr><td>Complements and data</td><td>Why access and data combination matter</td><td>Interoperability, Art. 6(7); data combination, Art. 5(2)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="eyebrow" style="margin:2rem 0 1rem">Toolbox 2 · What the DMA does</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Tool</th><th>The question it asks</th><th>Where we use it</th></tr></thead>
+        <tbody>
+          <tr><td>Market failure against government failure</td><td>Is the cure worse than the disease? Regulators lack information and can be captured.</td><td>Lecture 1, Seminar 1</td></tr>
+          <tr><td>Rules against standards</td><td>Is a clear rule cheaper overall than a case-by-case test?</td><td>Lecture 2, Seminar 3</td></tr>
+          <tr><td>Goodhart’s law</td><td>What happens when a measure, such as a user threshold, becomes a target?</td><td>Lecture 2</td></tr>
+          <tr><td>Error costs</td><td>Which mistake costs more: banning a good practice, or allowing a bad one?</td><td>Lecture 3</td></tr>
+          <tr><td>Raising rivals’ costs</td><td>Can a firm gain from a rule that raises its own costs, if it raises its rivals’ more?</td><td>Lecture 3, Seminar 3</td></tr>
+          <tr><td>Compliance costs</td><td>What does compliance cost firms and the regulator, and who pays in the end?</td><td>Lecture 3, Seminar 3</td></tr>
+          <tr><td>Unintended consequences</td><td>How do firms change their behaviour to avoid a rule, and what does that do to innovation?</td><td>Lecture 2, Lecture 5</td></tr>
+          <tr><td>Responsive regulation</td><td>When should a regulator persuade, and when should it punish?</td><td>Lecture 4, Seminar 2</td></tr>
+          <tr><td>Regulating over time and across borders</td><td>Does a rule written for today’s technology fit tomorrow’s? Does it spread to other countries?</td><td>Lecture 5</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="takeaways" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Why it matters for your career</p>
+      <h2>One method, four jobs</h2>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>If you become</th><th>The card teaches you to</th></tr></thead>
+        <tbody>
+          <tr><td>A lawyer in a firm</td><td>Tell a client which obligations will bite, at what size, and what a court or the Commission will look at to decide.</td></tr>
+          <tr><td>In-house counsel at a platform</td><td>Explain a provision to the engineers who must implement it, and estimate what compliance will cost.</td></tr>
+          <tr><td>A regulator</td><td>Choose the indicator that will show a rule failing, and know what a small team can verify.</td></tr>
+          <tr><td>A policy adviser</td><td>Draft a provision, state the assumptions it rests on, and write the clause that allows it to be corrected.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="two" style="margin-top:1.4rem">
+      <div class="panel">
+        <p class="eyebrow">By the end of the course, you will be able to</p>
+        <ol class="outcomes">
+          <li>Explain how network effects, switching costs and multi-sided markets shape digital markets, to a reader from another discipline.</li>
+          <li>Apply the DMA’s designation rules and obligations to a set of facts.</li>
+          <li>State the assumptions a rule makes about technology and markets, and name the indicator that would show them wrong.</li>
+          <li>Assess who bears the costs of a rule, using the tools of law and economics.</li>
+          <li>Draft a short regulatory provision and justify the choice between a rule and a standard.</li>
+        </ol>
+      </div>
+      <div class="panel">
+        <p class="eyebrow">Why games</p>
+        <p>Most sessions run two or three games, followed by a short explanation of what they show. You learn a concept by using it before you hear its name, then meet it again in every later session. The games need your full attention, which is one reason screens stay closed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="grading" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Grading &amp; workload</p>
+      <h2>Two grades, one final mark</h2>
+    </div>
+    <div class="two">
+      <div class="panel">
+        <span class="big-num tabnum">30%</span>
+        <h3>In-class pleadings</h3>
+        <p>Three seminar presentations by your team, one per stage of the Texel case. Six minutes of presentation, followed by about six minutes of questions. Every member of a team receives the same grade. Each member presents at least once.</p>
+      </div>
+      <div class="panel">
+        <span class="big-num tabnum">70%</span>
+        <h3>Final exam</h3>
+        <p>An individual case study on a rule you have not seen in class. You fill in its hypothesis card and argue each line with the law, the economics of the market it targets, and its likely consequences.</p>
+        <p>Format, date and duration <span class="tba">to be announced</span>.</p>
+      </div>
+    </div>
+    <h3 class="eyebrow" style="margin:2rem 0 1rem">How the seminars are graded</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Criterion</th><th>What I look for</th></tr></thead>
+        <tbody>
+          <tr><td>Law</td><td>The provisions are identified and applied correctly to the Texel case.</td></tr>
+          <tr><td>Why the rule exists</td><td>The economics of the market is explained with at least one concept from Toolbox 1.</td></tr>
+          <tr><td>What the rule does</td><td>Consequences are assessed with at least one tool from Toolbox 2, including who pays.</td></tr>
+          <tr><td>Hypothesis card</td><td>Each of the six lines is filled in, and line 05 names something that could be observed.</td></tr>
+          <tr><td>Answers</td><td>How the team answers the questions aimed at its card. A team that changes its position for a good reason is rewarded, not penalised.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="two" style="margin-top:1.4rem">
+      <div class="panel">
+        <h3>Using AI tools</h3>
+        <ul>
+          <li><b>Seminars.</b> Use any tools you like to prepare, including AI. Say in one line on your card which ones you used, and check every source yourself.</li>
+          <li><b>Lecture 4.</b> AI tools are the subject of the lab.</li>
+          <li><b>Final exam.</b> The exam instructions state in writing whether AI tools are allowed.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Workload</h3>
+        <p>Plan two to three hours of reading before each lecture, and two to three hours of team preparation before each seminar. Instructions for the pleadings are posted on Canvas before Lecture 1.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="policies" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Policies</p>
+      <h2>How we work together</h2>
+    </div>
+    <div class="policies">
+      <div class="policy key"><h3>Devices</h3><p>No laptops, tablets or phones in lectures and seminars. This is a strict policy. The one exception is Lecture 4, the lab, where a laptop is required. Bring paper and a pen to take notes.</p></div>
+      <div class="policy"><h3>Attendance</h3><p>Attendance is mandatory. The games and seminars cannot be made up later. If you miss more than one session, you will not be allowed to take the retake exam.</p></div>
+      <div class="policy"><h3>Chatham House Rule</h3><p>The Chatham House Rule applies to the whole course. You may use what is said in class, but not reveal who said it.</p></div>
+      <div class="policy"><h3>Privacy in class</h3><p>Do not record, photograph or share online any interaction involving classmates or the teaching team. Do not share course materials with anyone outside the course without the instructor’s written permission.</p></div>
+      <div class="policy"><h3>Academic integrity</h3><p>VU Amsterdam’s rules on fraud and plagiarism apply. Discussing concepts with classmates is encouraged. A fabricated citation, whether written by you or by an AI tool, counts as fraud.</p></div>
+      <div class="policy"><h3>Wellbeing &amp; accessibility</h3><p>Your health matters as much as your grade. If you need accommodations, or if you are struggling, contact the VU’s student advisers early, and feel free to speak to the instructor after class.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="resources" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Resources</p>
+      <h2>Before, during and after</h2>
+      <p>The legal sources and data we use in class. Course documents, team lists and the Texel files are on Canvas.</p>
+    </div>
+    <div class="res">
+      <a href="https://eur-lex.europa.eu/eli/reg/2022/1925/oj" target="_blank" rel="noopener"><b>The Digital Markets Act</b><span>Regulation (EU) 2022/1925 on EUR-Lex. Bring a printed copy of Articles 1 to 7 to every session.</span></a>
+      <a href="https://digital-markets-act.ec.europa.eu/" target="_blank" rel="noopener"><b>The Commission’s DMA website</b><span>Gatekeepers, decisions, compliance reports and workshops. Used in Lectures 2 to 4.</span></a>
+      <a href="https://digital-markets-act.ec.europa.eu/factsheet-how-dma-ensures-businesses-using-bookingcom-are-free-set-their-prices-and-bookingcom-2026-09-28_en" target="_blank" rel="noopener"><b>Booking and price parity</b><span>The Commission’s factsheet on how the DMA lets businesses set their prices on Booking.com (September 2026). Used in Lecture 1.</span></a>
+      <a href="https://texel.nl/wp-content/uploads/2025/01/Waardevol-toerisme-Texel-definitief.pdf" target="_blank" rel="noopener"><b>Gemeente Texel · Waardevol toerisme</b><span>The municipality’s report on tourism on the island (December 2024), in Dutch. The source of most Texel figures.</span></a>
+      <a href="https://www.networklawreview.org/" target="_blank" rel="noopener"><b>Network Law Review</b><span>Short articles on law, technology and economics, including the DMA.</span></a>
+      <a href="https://www.youtube.com/channel/UCoxJ0e-teWbXsId_c9d99Dg" target="_blank" rel="noopener"><b>Scaling Theory podcast</b><span>The instructor’s podcast on technology, law and complexity.</span></a>
+    </div>
+    <div class="sources">
+      <p class="label">Sources for the Texel figures</p>
+      <p>Population: CBS, via <a href="https://allecijfers.nl/gemeente/texel/" target="_blank" rel="noopener">AlleCijfers</a> (1 January 2026). Visitors, nights, beds and economy: Gemeente Texel, <a href="https://texel.nl/wp-content/uploads/2025/01/Waardevol-toerisme-Texel-definitief.pdf" target="_blank" rel="noopener">Waardevol toerisme Texel</a> (December 2024). Ferry: <a href="https://www.teso.nl/documents/112/TESO_jaarverslag_2024-2025_web.pdf" target="_blank" rel="noopener">TESO annual report 2024/2025</a>. Hotel distribution in Europe: HOTREC, European Hotel Distribution Study, reported by <a href="https://www.phocuswire.com/news/distribution/hotel-direct-ota-distribution-europe-hotrec" target="_blank" rel="noopener">PhocusWire</a>. Hotels’ claim against Booking.com: <a href="https://nltimes.nl/2026/05/07/part-bookingcom-records-seized-15000-hotels-claim-overpaid-commissions" target="_blank" rel="noopener">NL Times</a> (7 May 2026). Booking’s designation and compliance date: <a href="https://digital-markets-act.ec.europa.eu/booking-must-comply-all-relevant-obligations-under-digital-markets-act-2024-11-14_en" target="_blank" rel="noopener">European Commission</a> (14 November 2024).</p>
+    </div>
+  </div>
+</section>
+</main>
+<div class="sea-strip" aria-hidden="true">
+  <div class="mini"><svg viewBox="0 0 44 48"><path d="M22 4 L22 38" stroke="var(--hull)" stroke-width="1.6"/><path d="M21 6 Q8 22 4 37 L21 37 Z" fill="var(--beacon)"/><path d="M23 8 Q33 24 36 37 L23 37 Z" fill="var(--surface)" stroke="var(--hull)" stroke-width=".8"/><path d="M8 39 L38 39 L34 44 L12 44 Z" fill="var(--hull)"/></svg></div>
+  <div class="mini m2"><svg viewBox="0 0 44 48"><path d="M22 4 L22 38" stroke="var(--hull)" stroke-width="1.6"/><path d="M21 6 Q8 22 4 37 L21 37 Z" fill="var(--sea)"/><path d="M23 8 Q33 24 36 37 L23 37 Z" fill="var(--surface)" stroke="var(--hull)" stroke-width=".8"/><path d="M8 39 L38 39 L34 44 L12 44 Z" fill="var(--hull)"/></svg></div>
+  <svg class="waves" viewBox="0 0 2400 60" preserveAspectRatio="none"><path class="w1" d="M0,60 L0,22.0 L10,23.5 L20,24.8 L30,26.1 L40,27.2 L50,28.1 L60,28.7 L70,29.0 L80,29.0 L90,28.7 L100,28.1 L110,27.2 L120,26.1 L130,24.8 L140,23.5 L150,22.0 L160,20.5 L170,19.2 L180,17.9 L190,16.8 L200,15.9 L210,15.3 L220,15.0 L230,15.0 L240,15.3 L250,15.9 L260,16.8 L270,17.9 L280,19.2 L290,20.5 L300,22.0 L310,23.5 L320,24.8 L330,26.1 L340,27.2 L350,28.1 L360,28.7 L370,29.0 L380,29.0 L390,28.7 L400,28.1 L410,27.2 L420,26.1 L430,24.8 L440,23.5 L450,22.0 L460,20.5 L470,19.2 L480,17.9 L490,16.8 L500,15.9 L510,15.3 L520,15.0 L530,15.0 L540,15.3 L550,15.9 L560,16.8 L570,17.9 L580,19.2 L590,20.5 L600,22.0 L610,23.5 L620,24.8 L630,26.1 L640,27.2 L650,28.1 L660,28.7 L670,29.0 L680,29.0 L690,28.7 L700,28.1 L710,27.2 L720,26.1 L730,24.8 L740,23.5 L750,22.0 L760,20.5 L770,19.2 L780,17.9 L790,16.8 L800,15.9 L810,15.3 L820,15.0 L830,15.0 L840,15.3 L850,15.9 L860,16.8 L870,17.9 L880,19.2 L890,20.5 L900,22.0 L910,23.5 L920,24.8 L930,26.1 L940,27.2 L950,28.1 L960,28.7 L970,29.0 L980,29.0 L990,28.7 L1000,28.1 L1010,27.2 L1020,26.1 L1030,24.8 L1040,23.5 L1050,22.0 L1060,20.5 L1070,19.2 L1080,17.9 L1090,16.8 L1100,15.9 L1110,15.3 L1120,15.0 L1130,15.0 L1140,15.3 L1150,15.9 L1160,16.8 L1170,17.9 L1180,19.2 L1190,20.5 L1200,22.0 L1210,23.5 L1220,24.8 L1230,26.1 L1240,27.2 L1250,28.1 L1260,28.7 L1270,29.0 L1280,29.0 L1290,28.7 L1300,28.1 L1310,27.2 L1320,26.1 L1330,24.8 L1340,23.5 L1350,22.0 L1360,20.5 L1370,19.2 L1380,17.9 L1390,16.8 L1400,15.9 L1410,15.3 L1420,15.0 L1430,15.0 L1440,15.3 L1450,15.9 L1460,16.8 L1470,17.9 L1480,19.2 L1490,20.5 L1500,22.0 L1510,23.5 L1520,24.8 L1530,26.1 L1540,27.2 L1550,28.1 L1560,28.7 L1570,29.0 L1580,29.0 L1590,28.7 L1600,28.1 L1610,27.2 L1620,26.1 L1630,24.8 L1640,23.5 L1650,22.0 L1660,20.5 L1670,19.2 L1680,17.9 L1690,16.8 L1700,15.9 L1710,15.3 L1720,15.0 L1730,15.0 L1740,15.3 L1750,15.9 L1760,16.8 L1770,17.9 L1780,19.2 L1790,20.5 L1800,22.0 L1810,23.5 L1820,24.8 L1830,26.1 L1840,27.2 L1850,28.1 L1860,28.7 L1870,29.0 L1880,29.0 L1890,28.7 L1900,28.1 L1910,27.2 L1920,26.1 L1930,24.8 L1940,23.5 L1950,22.0 L1960,20.5 L1970,19.2 L1980,17.9 L1990,16.8 L2000,15.9 L2010,15.3 L2020,15.0 L2030,15.0 L2040,15.3 L2050,15.9 L2060,16.8 L2070,17.9 L2080,19.2 L2090,20.5 L2100,22.0 L2110,23.5 L2120,24.8 L2130,26.1 L2140,27.2 L2150,28.1 L2160,28.7 L2170,29.0 L2180,29.0 L2190,28.7 L2200,28.1 L2210,27.2 L2220,26.1 L2230,24.8 L2240,23.5 L2250,22.0 L2260,20.5 L2270,19.2 L2280,17.9 L2290,16.8 L2300,15.9 L2310,15.3 L2320,15.0 L2330,15.0 L2340,15.3 L2350,15.9 L2360,16.8 L2370,17.9 L2380,19.2 L2390,20.5 L2400,22.0 L2400,60 Z"/><path class="w2" d="M0,60 L0,38.8 L10,39.0 L20,38.7 L30,37.9 L40,36.8 L50,35.3 L60,33.8 L70,32.3 L80,30.9 L90,29.8 L100,29.2 L110,29.0 L120,29.3 L130,30.1 L140,31.2 L150,32.7 L160,34.2 L170,35.7 L180,37.1 L190,38.2 L200,38.8 L210,39.0 L220,38.7 L230,37.9 L240,36.8 L250,35.3 L260,33.8 L270,32.3 L280,30.9 L290,29.8 L300,29.2 L310,29.0 L320,29.3 L330,30.1 L340,31.2 L350,32.7 L360,34.2 L370,35.7 L380,37.1 L390,38.2 L400,38.8 L410,39.0 L420,38.7 L430,37.9 L440,36.8 L450,35.3 L460,33.8 L470,32.3 L480,30.9 L490,29.8 L500,29.2 L510,29.0 L520,29.3 L530,30.1 L540,31.2 L550,32.7 L560,34.2 L570,35.7 L580,37.1 L590,38.2 L600,38.8 L610,39.0 L620,38.7 L630,37.9 L640,36.8 L650,35.3 L660,33.8 L670,32.3 L680,30.9 L690,29.8 L700,29.2 L710,29.0 L720,29.3 L730,30.1 L740,31.2 L750,32.7 L760,34.2 L770,35.7 L780,37.1 L790,38.2 L800,38.8 L810,39.0 L820,38.7 L830,37.9 L840,36.8 L850,35.3 L860,33.8 L870,32.3 L880,30.9 L890,29.8 L900,29.2 L910,29.0 L920,29.3 L930,30.1 L940,31.2 L950,32.7 L960,34.2 L970,35.7 L980,37.1 L990,38.2 L1000,38.8 L1010,39.0 L1020,38.7 L1030,37.9 L1040,36.8 L1050,35.3 L1060,33.8 L1070,32.3 L1080,30.9 L1090,29.8 L1100,29.2 L1110,29.0 L1120,29.3 L1130,30.1 L1140,31.2 L1150,32.7 L1160,34.2 L1170,35.7 L1180,37.1 L1190,38.2 L1200,38.8 L1210,39.0 L1220,38.7 L1230,37.9 L1240,36.8 L1250,35.3 L1260,33.8 L1270,32.3 L1280,30.9 L1290,29.8 L1300,29.2 L1310,29.0 L1320,29.3 L1330,30.1 L1340,31.2 L1350,32.7 L1360,34.2 L1370,35.7 L1380,37.1 L1390,38.2 L1400,38.8 L1410,39.0 L1420,38.7 L1430,37.9 L1440,36.8 L1450,35.3 L1460,33.8 L1470,32.3 L1480,30.9 L1490,29.8 L1500,29.2 L1510,29.0 L1520,29.3 L1530,30.1 L1540,31.2 L1550,32.7 L1560,34.2 L1570,35.7 L1580,37.1 L1590,38.2 L1600,38.8 L1610,39.0 L1620,38.7 L1630,37.9 L1640,36.8 L1650,35.3 L1660,33.8 L1670,32.3 L1680,30.9 L1690,29.8 L1700,29.2 L1710,29.0 L1720,29.3 L1730,30.1 L1740,31.2 L1750,32.7 L1760,34.2 L1770,35.7 L1780,37.1 L1790,38.2 L1800,38.8 L1810,39.0 L1820,38.7 L1830,37.9 L1840,36.8 L1850,35.3 L1860,33.8 L1870,32.3 L1880,30.9 L1890,29.8 L1900,29.2 L1910,29.0 L1920,29.3 L1930,30.1 L1940,31.2 L1950,32.7 L1960,34.2 L1970,35.7 L1980,37.1 L1990,38.2 L2000,38.8 L2010,39.0 L2020,38.7 L2030,37.9 L2040,36.8 L2050,35.3 L2060,33.8 L2070,32.3 L2080,30.9 L2090,29.8 L2100,29.2 L2110,29.0 L2120,29.3 L2130,30.1 L2140,31.2 L2150,32.7 L2160,34.2 L2170,35.7 L2180,37.1 L2190,38.2 L2200,38.8 L2210,39.0 L2220,38.7 L2230,37.9 L2240,36.8 L2250,35.3 L2260,33.8 L2270,32.3 L2280,30.9 L2290,29.8 L2300,29.2 L2310,29.0 L2320,29.3 L2330,30.1 L2340,31.2 L2350,32.7 L2360,34.2 L2370,35.7 L2380,37.1 L2390,38.2 L2400,38.8 L2400,60 Z"/></svg>
+</div>
+
+<footer class="wrap">
+  <p class="sign">Think across silos, act with clarity.</p>
+  <p class="meta">Foundations: Law &amp; Technology &amp; Economics · R_LTCLED · Vrije Universiteit Amsterdam · Period 3, 2027 · Thibault Schrepel</p>
 </footer>
 
 <script>
-(function(){var links=[].slice.call(document.querySelectorAll('nav.toc a'));var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
-function upd(){var y=window.scrollY+120,cur=0;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});links.forEach(function(a,i){a.classList.toggle('on',i===cur)})}
-window.addEventListener('scroll',upd,{passive:true});upd();})();
+(function(){
+  "use strict";
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function store(){ try { return window.localStorage; } catch(e){ return null; } }
+  function getJSON(k, d){ var s = store(); if(!s) return d; try { var v = s.getItem(k); return v ? JSON.parse(v) : d; } catch(e){ return d; } }
+  function setJSON(k, v){ var s = store(); if(!s) return; try { s.setItem(k, JSON.stringify(v)); } catch(e){} }
+
+  /* self-check */
+  var checks = getJSON("found27-checks", {});
+  document.querySelectorAll(".checks").forEach(function(box){
+    var inputs = box.querySelectorAll("input[type=checkbox]");
+    var bar = box.querySelector(".bar i"), count = box.querySelector(".count");
+    function refresh(){
+      var done = 0; inputs.forEach(function(i){ if(i.checked) done++; });
+      bar.style.width = (done/inputs.length*100) + "%";
+      count.textContent = done + "/" + inputs.length;
+    }
+    inputs.forEach(function(i){
+      if (checks[i.id]) i.checked = true;
+      i.addEventListener("change", function(){ checks[i.id] = i.checked; setJSON("found27-checks", checks); refresh(); });
+    });
+    refresh();
+  });
+
+  /* hypothesis card */
+  var ids = ["hc-1","hc-2","hc-3","hc-4","hc-5","hc-6"];
+  var labels = ["The rule","What it assumes about the technology","What it assumes about the market","Who pays if the assumption is wrong","Which indicator would show it is wrong","What triggers revision"];
+  var saved = getJSON("found27-card", {});
+  var savedEl = document.getElementById("hc-saved"), t = null;
+  ids.forEach(function(id){
+    var ta = document.getElementById(id); if(!ta) return;
+    if (saved[id]) ta.value = saved[id];
+    ta.addEventListener("input", function(){
+      saved[id] = ta.value;
+      clearTimeout(t);
+      t = setTimeout(function(){ setJSON("found27-card", saved); savedEl.textContent = "Saved in this browser"; }, 400);
+    });
+  });
+  var example = Array.prototype.map.call(document.querySelectorAll(".example ol li"), function(li){ return li.textContent.trim(); });
+  example[0] = "DMA, Article 5(3). " + example[0];
+  document.getElementById("hc-example").addEventListener("click", function(){
+    ids.forEach(function(id, k){ var ta = document.getElementById(id); ta.value = example[k]; saved[id] = example[k]; });
+    setJSON("found27-card", saved); savedEl.textContent = "Worked example loaded";
+  });
+  var clearBtn = document.getElementById("hc-clear"), armed = false, armT = null;
+  clearBtn.addEventListener("click", function(){
+    if (!armed){ armed = true; clearBtn.textContent = "Click again to clear"; clearTimeout(armT); armT = setTimeout(function(){ armed = false; clearBtn.textContent = "Clear"; }, 3000); return; }
+    armed = false; clearBtn.textContent = "Clear";
+    ids.forEach(function(id){ document.getElementById(id).value = ""; saved[id] = ""; });
+    setJSON("found27-card", saved); savedEl.textContent = "Card cleared";
+  });
+  document.getElementById("hc-copy").addEventListener("click", function(){
+    var text = "Hypothesis card\n\n" + ids.map(function(id, k){ return (k+1) + ". " + labels[k] + "\n" + (document.getElementById(id).value || ""); }).join("\n\n");
+    function fallback(){
+      var first = document.getElementById("hc-1"); first.focus(); first.select();
+      savedEl.textContent = "Copy is blocked here. Select the text and copy it manually.";
+    }
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ savedEl.textContent = "Card copied"; }, fallback);
+      } else { fallback(); }
+    } catch(e){ fallback(); }
+  });
+
+  /* sections rise into view */
+  if (!reduce && window.IntersectionObserver){
+    var rv = document.querySelectorAll(".section-head,.thesis,.stage,.part,.panel,.policy,.res a,.island,.table-wrap,.route-wrap,.hcard,.example");
+    var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } }); }, {rootMargin:"0px 0px -6% 0px"});
+    rv.forEach(function(el, i){ var r = el.getBoundingClientRect(); if (r.top < window.innerHeight) return; el.classList.add("reveal"); io.observe(el); });
+  }
+
+  /* hero canvas: Texel seen from the sea. Clouds, gulls, a container ship on the horizon, sailing boats,
+     a fishing boat followed by gulls, the TESO ferry, buoys, seals on a sandbank, dunes, sheep and the lighthouse.
+     Click the sea to launch a boat. */
+  var hero = document.querySelector(".hero");
+  var cv = document.getElementById("sky"); if(!cv || !cv.getContext) return;
+  var ctx = cv.getContext("2d"), W = 0, H = 0, T = {}, running = false, visible = true, last = 0;
+  var hy = 0, sceneH = 0, dune = [], sheep = [], gulls = [], clouds = [], boats = [], sparks = [], buoys = [], seals = [], stars = [], ripples = [];
+  var trawler = null, cargo = null, bank = null, launched = 0;
+  function readTokens(){
+    var s = getComputedStyle(document.documentElement);
+    function g(n){ return s.getPropertyValue(n).trim(); }
+    T = { top:g("--sky-top"), bottom:g("--sky-bottom"), bg:g("--bg"), water:g("--water"), water2:g("--water-deep"), wline:g("--water-line"),
+      dune:g("--dune"), dune2:g("--dune-2"), grass:g("--grass"), red:g("--beacon"), sea:g("--sea"), green:g("--marram"),
+      hull:g("--hull"), cabin:g("--cabin"), gull:g("--gull"), beam:g("--beam"), cloud:g("--cloud"), foam:g("--foam"), seal:g("--seal"),
+      dark:g("--is-dark") === "1", white:"#ffffff" };
+    T.sails = [T.red, T.white, T.sea, T.green, T.white];
+  }
+  var seed = 11; function rnd(){ seed = (seed*16807) % 2147483647; return (seed-1)/2147483646; }
+  function clear(hex){ var h = hex.replace("#",""); if (h.length === 3) h = h.replace(/(.)/g,"$1$1"); var n = parseInt(h,16); return "rgba(" + (n>>16&255) + "," + (n>>8&255) + "," + (n&255) + ",0)"; }
+  function depth(y){ return Math.max(0, Math.min(1, (y - hy)/(H - hy))); }
+  function scl(y){ return 0.28 + 0.72*depth(y); }
+  function duneY(x){ var i = Math.max(0, Math.min(dune.length-1, Math.round(x/6))); return dune[i]; }
+  function smooth(e){ return e*e*(3 - 2*e); }
+
+  function newBoat(x, y, dir, user){
+    return { x:x, y:y, dir:dir, v:.25 + Math.random()*.35, size:34 + Math.random()*14, col:T.sails[Math.floor(Math.random()*T.sails.length)],
+      jib:Math.random() < .5 ? T.white : T.sails[Math.floor(Math.random()*3)], ph:Math.random()*6, user:!!user, cat:Math.random() < .45 };
+  }
+  function seaY(f){ return hy + sceneH*f; }
+
+  function build(){
+    seed = 11; dune = []; sheep = []; gulls = []; clouds = []; sparks = []; buoys = []; seals = []; stars = [];
+    var padB = parseFloat(getComputedStyle(document.querySelector(".hero-inner")).paddingBottom) || 220;
+    sceneH = Math.min(H*0.46, padB + 12); hy = H - sceneH;
+    var start = W < 700 ? 0.5 : 0.46, p1 = rnd()*6, p2 = rnd()*6;
+    for (var x=0; x<=W+6; x+=6){
+      var u = x/W, e = u < start ? 0 : smooth(Math.min(1, (u - start)/(1 - start)*2.6));
+      dune.push(H + 14 - e*(14 + sceneH*0.33) - Math.sin(u*11 + p1)*sceneH*0.045*e - Math.sin(u*29 + p2)*sceneH*0.015*e);
+    }
+    for (var k=0;k<8;k++){ sheep.push({x:W*(0.62 + rnd()*0.2), s:2.6 + rnd()*1.4, ph:rnd()*6}); }
+    var gc = Math.max(3, Math.min(7, Math.round(W/200)));
+    for (var j=0;j<gc;j++){ gulls.push({x:W*(0.72 + rnd()*0.28), y:H*(0.12 + rnd()*0.3), s:5 + rnd()*4, v:.18 + rnd()*.25, ph:rnd()*6}); }
+    for (var c=0;c<4;c++){ clouds.push({x:W*(0.6 + rnd()*0.4), y:H*(0.08 + rnd()*0.3), w:70 + rnd()*110, v:.04 + rnd()*.07}); }
+    for (var s=0;s<Math.round(W/22);s++){ sparks.push({x:rnd()*W, y:hy + 4 + rnd()*(sceneH - 4), ph:rnd()*20, l:3 + rnd()*6}); }
+    if (T.dark){ for (var z=0;z<70;z++){ stars.push({x:rnd()*W, y:rnd()*hy*0.9, r:.4 + rnd()*1.1, ph:rnd()*9}); } }
+    buoys = [{x:W*0.33, y:seaY(0.58), c:"red", ph:0}, {x:W*0.47, y:seaY(0.36), c:"green", ph:2}];
+    bank = {x:W*0.2, y:seaY(0.27), w:Math.max(80, W*0.13)};
+    seals = [{dx:-0.3, ph:0}, {dx:0.02, ph:2.2}, {dx:0.3, ph:4.1}];
+    boats = [];
+    var init = W < 700 ? 3 : 6;
+    for (var b=0;b<init;b++){ var by = seaY(0.08 + rnd()*0.8); var bb = newBoat(rnd()*W*0.9, by, rnd() < .5 ? 1 : -1); boats.push(bb); }
+    trawler = {x:W*0.62, y:seaY(0.26), dir:-1, v:.12};
+    cargo = {x:W*0.7, v:.05};
+  }
+
+  /* drawing helpers */
+  function gullShape(x, y, s, f){
+    ctx.beginPath(); ctx.moveTo(x - s, y - s*(0.35 + f)); ctx.quadraticCurveTo(x - s*0.45, y - s*0.55, x, y); ctx.quadraticCurveTo(x + s*0.45, y - s*0.55, x + s, y - s*(0.35 + f)); ctx.stroke();
+  }
+  function drawCloudA(c, k){
+    ctx.fillStyle = T.cloud; ctx.globalAlpha = (T.dark ? .5 : .75)*k;
+    var w = c.w;
+    ctx.beginPath();
+    ctx.ellipse(c.x, c.y, w*0.5, w*0.13, 0, 0, Math.PI*2);
+    ctx.moveTo(c.x, c.y); ctx.ellipse(c.x - w*0.18, c.y - w*0.08, w*0.2, w*0.13, 0, 0, Math.PI*2);
+    ctx.ellipse(c.x + w*0.1, c.y - w*0.12, w*0.24, w*0.17, 0, 0, Math.PI*2);
+    ctx.fill(); ctx.globalAlpha = 1;
+  }
+  function drawCargo(){
+    var x = cargo.x, y = hy + 1, L = Math.min(90, W*0.08);
+    ctx.globalAlpha = .65;
+    ctx.fillStyle = T.hull; ctx.fillRect(x - L/2, y - 4, L, 4);
+    var cols = [T.red, T.sea, T.green, T.hull, T.red, T.sea, T.green];
+    for (var i=0;i<7;i++){ ctx.fillStyle = cols[i]; ctx.fillRect(x - L/2 + 6 + i*(L*0.1), y - 8, L*0.09, 4); }
+    ctx.fillStyle = T.cabin; ctx.fillRect(x + L*0.32, y - 12, L*0.1, 8);
+    ctx.globalAlpha = 1;
+  }
+  function drawSail(b, t){
+    var s = b.size*scl(b.y), d = b.dir, bob = Math.sin(t/650 + b.ph)*1.2*scl(b.y), heel = Math.sin(t/1300 + b.ph)*0.06 + d*0.05;
+    /* wake */
+    ctx.strokeStyle = T.foam; ctx.lineWidth = 1; ctx.globalAlpha = .55;
+    ctx.beginPath(); ctx.moveTo(b.x - d*s*0.45, b.y + s*0.1); ctx.quadraticCurveTo(b.x - d*s*1.1, b.y + s*0.06, b.x - d*s*1.9, b.y + s*0.16); ctx.stroke();
+    ctx.globalAlpha = .3; ctx.beginPath(); ctx.moveTo(b.x - d*s*0.45, b.y + s*0.13); ctx.lineTo(b.x - d*s*1.4, b.y + s*0.24); ctx.stroke();
+    ctx.globalAlpha = 1;
+    ctx.save(); ctx.translate(b.x, b.y + bob); ctx.rotate(heel);
+    /* reflection */
+    ctx.globalAlpha = .12; ctx.fillStyle = b.col === T.white ? T.wline : b.col;
+    ctx.beginPath(); ctx.moveTo(0, s*0.14); ctx.lineTo(-d*s*0.5, s*0.2); ctx.lineTo(0, s*0.6); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
+    /* hull (catamaran: two floats) */
+    ctx.fillStyle = T.hull;
+    if (b.cat){
+      ctx.fillRect(-s*0.5, 0, s, s*0.05);
+      ctx.beginPath(); ctx.ellipse(0, s*0.08, s*0.52, s*0.05, 0, 0, Math.PI*2); ctx.fill();
+    } else {
+      ctx.beginPath(); ctx.moveTo(-s*0.48, 0); ctx.lineTo(s*0.48, 0); ctx.lineTo(s*0.36, s*0.13); ctx.lineTo(-s*0.36, s*0.13); ctx.closePath(); ctx.fill();
+    }
+    /* mast */
+    ctx.strokeStyle = T.hull; ctx.lineWidth = Math.max(1, s*0.035);
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -s*1.12); ctx.stroke();
+    /* mainsail, filled by the wind */
+    var puff = 1 + Math.sin(t/900 + b.ph)*0.06;
+    ctx.fillStyle = b.col; ctx.strokeStyle = T.hull; ctx.lineWidth = .7;
+    ctx.beginPath(); ctx.moveTo(-d*s*0.02, -s*1.08); ctx.quadraticCurveTo(-d*s*0.42*puff, -s*0.55, -d*s*0.56, -s*0.07); ctx.lineTo(-d*s*0.02, -s*0.07); ctx.closePath(); ctx.fill(); ctx.stroke();
+    /* jib */
+    ctx.fillStyle = b.jib;
+    ctx.beginPath(); ctx.moveTo(d*s*0.02, -s*0.98); ctx.quadraticCurveTo(d*s*0.34*puff, -s*0.45, d*s*0.46, -s*0.06); ctx.lineTo(d*s*0.03, -s*0.06); ctx.closePath(); ctx.fill(); ctx.stroke();
+    /* pennant */
+    ctx.fillStyle = T.red; ctx.beginPath(); ctx.moveTo(0, -s*1.12); ctx.lineTo(-d*s*(0.16 + Math.sin(t/180 + b.ph)*0.03), -s*1.09); ctx.lineTo(0, -s*1.06); ctx.fill();
+    ctx.restore();
+  }
+  function drawTrawler(t){
+    var b = trawler, s = 58*scl(b.y), d = b.dir, bob = Math.sin(t/800)*1.1;
+    ctx.save(); ctx.translate(b.x, b.y + bob);
+    ctx.strokeStyle = T.foam; ctx.globalAlpha = .5; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(-d*s*0.55, s*0.12); ctx.lineTo(-d*s*1.5, s*0.2); ctx.stroke(); ctx.globalAlpha = 1;
+    /* outriggers and nets */
+    ctx.strokeStyle = T.hull; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(0, -s*0.55); ctx.lineTo(-s*0.75, -s*0.05); ctx.moveTo(0, -s*0.55); ctx.lineTo(s*0.75, -s*0.05); ctx.stroke();
+    ctx.globalAlpha = .5; ctx.beginPath(); ctx.moveTo(-s*0.75, -s*0.05); ctx.lineTo(-s*0.8, s*0.25); ctx.moveTo(s*0.75, -s*0.05); ctx.lineTo(s*0.8, s*0.25); ctx.stroke(); ctx.globalAlpha = 1;
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -s*0.7); ctx.stroke();
+    /* hull */
+    ctx.fillStyle = T.sea; ctx.beginPath(); ctx.moveTo(-s*0.5, -s*0.04); ctx.lineTo(s*0.55, -s*0.1); ctx.lineTo(s*0.42, s*0.14); ctx.lineTo(-s*0.42, s*0.14); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = T.white; ctx.fillRect(-s*0.45, s*0.02, s*0.9, s*0.025);
+    ctx.fillStyle = T.cabin; ctx.fillRect(d > 0 ? -s*0.3 : s*0.05, -s*0.26, s*0.26, s*0.22);
+    ctx.fillStyle = T.hull; ctx.fillRect(d > 0 ? -s*0.26 : s*0.09, -s*0.2, s*0.18, s*0.05);
+    ctx.restore();
+    /* gulls following the catch */
+    ctx.strokeStyle = T.gull; ctx.lineWidth = 1.1;
+    for (var i=0;i<4;i++){
+      var a = t/900 + i*1.6, r = s*(0.7 + i*0.18);
+      gullShape(b.x + Math.cos(a)*r - d*s*0.6, b.y - s*1.1 - Math.sin(a*1.3)*s*0.35, 3.5 + scl(b.y)*2, Math.sin(t/200 + i)*0.4);
+    }
+  }
+  function drawFerry(t){
+    var span = W + 260, x = ((t/48) % span) - 130, y = seaY(0.3), s = scl(y), L = 92*s, bob = Math.sin(t/700)*0.9;
+    ctx.strokeStyle = T.foam; ctx.globalAlpha = .6; ctx.lineWidth = 1.2;
+    ctx.beginPath(); ctx.moveTo(x - L/2 - 2, y + 9*s); ctx.quadraticCurveTo(x - L, y + 7*s, x - L*1.6, y + 12*s); ctx.stroke(); ctx.globalAlpha = 1;
+    ctx.save(); ctx.translate(x, y + bob);
+    ctx.fillStyle = T.hull; ctx.beginPath(); ctx.moveTo(-L/2, 0); ctx.lineTo(L/2, 0); ctx.lineTo(L/2 - 6*s, 9*s); ctx.lineTo(-L/2 + 6*s, 9*s); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = T.sea; ctx.fillRect(-L/2 + 4*s, 2*s, L - 8*s, 2*s);
+    ctx.fillStyle = T.cabin; ctx.fillRect(-L*0.38, -10*s, L*0.76, 10*s);
+    ctx.fillStyle = T.hull; for (var i=0;i<8;i++){ ctx.fillRect(-L*0.33 + i*L*0.085, -7.5*s, L*0.045, 3*s); }
+    ctx.fillStyle = T.cabin; ctx.fillRect(-L*0.2, -17*s, L*0.4, 7*s);
+    ctx.fillStyle = T.hull; ctx.fillRect(-L*0.16, -15*s, L*0.32, 2*s);
+    ctx.fillStyle = T.red; ctx.fillRect(-3*s, -24*s, 6*s, 7*s);
+    /* smoke */
+    for (var k=0;k<4;k++){ var p = ((t/1400) + k/4) % 1; ctx.globalAlpha = (1 - p)*.35; ctx.fillStyle = T.cloud; ctx.beginPath(); ctx.arc(-p*26*s, -26*s - p*16*s, (2 + p*6)*s, 0, Math.PI*2); ctx.fill(); }
+    ctx.globalAlpha = 1; ctx.restore();
+  }
+  function drawBuoy(bu, t){
+    var s = 14*scl(bu.y), tilt = Math.sin(t/700 + bu.ph)*0.18, bob = Math.sin(t/650 + bu.ph)*1.4;
+    ctx.save(); ctx.translate(bu.x, bu.y + bob); ctx.rotate(tilt);
+    ctx.fillStyle = bu.c === "red" ? T.red : T.green;
+    if (bu.c === "red"){ ctx.beginPath(); ctx.moveTo(-s*0.45, 0); ctx.lineTo(0, -s*1.2); ctx.lineTo(s*0.45, 0); ctx.closePath(); ctx.fill(); }
+    else { ctx.fillRect(-s*0.35, -s*1.1, s*0.7, s*1.1); }
+    ctx.fillStyle = T.hull; ctx.fillRect(-s*0.5, 0, s, s*0.18);
+    var on = ((t + bu.ph*900) % 3200) < 420;
+    if (on){ ctx.globalAlpha = .9; ctx.fillStyle = bu.c === "red" ? "#ff6b5e" : "#7dff9a"; ctx.beginPath(); ctx.arc(0, -s*1.35, s*0.22, 0, Math.PI*2); ctx.fill();
+      ctx.globalAlpha = .25; ctx.beginPath(); ctx.arc(0, -s*1.35, s*0.8, 0, Math.PI*2); ctx.fill(); }
+    ctx.globalAlpha = 1; ctx.restore();
+    ctx.strokeStyle = T.foam; ctx.globalAlpha = .45; ctx.lineWidth = 1; ctx.beginPath(); ctx.ellipse(bu.x, bu.y + 3, s*0.8, s*0.12, 0, 0, Math.PI*2); ctx.stroke(); ctx.globalAlpha = 1;
+  }
+  function drawBank(t){
+    var b = bank, tide = Math.sin(t/9000)*0.12;
+    ctx.fillStyle = T.dune; ctx.beginPath(); ctx.ellipse(b.x, b.y, b.w*(0.5 + tide*0.3), b.w*0.045, 0, 0, Math.PI*2); ctx.fill();
+    ctx.strokeStyle = T.foam; ctx.globalAlpha = .6; ctx.lineWidth = 1; ctx.beginPath(); ctx.ellipse(b.x, b.y + 1.5, b.w*(0.53 + tide*0.3), b.w*0.05, 0, 0, Math.PI); ctx.stroke(); ctx.globalAlpha = 1;
+    var s = 13*scl(b.y);
+    for (var i=0;i<seals.length;i++){
+      var sl = seals[i], x = b.x + sl.dx*b.w, y = b.y - s*0.25;
+      var lift = Math.pow(Math.max(0, Math.sin(t/2600 + sl.ph)), 6);
+      ctx.fillStyle = T.seal;
+      ctx.beginPath(); ctx.ellipse(x, y, s*1.2, s*0.42, 0, 0, Math.PI*2); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(x - s*1.1, y); ctx.lineTo(x - s*1.75, y - s*0.25 - lift*s*0.3); ctx.lineTo(x - s*1.6, y + s*0.2); ctx.fill();
+      ctx.beginPath(); ctx.ellipse(x + s*1.05, y - s*0.15 - lift*s*0.75, s*0.42, s*0.34, -lift*0.6, 0, Math.PI*2); ctx.fill();
+    }
+  }
+  function drawHead(t){
+    var P = 7000, n = Math.floor(t/P), p = (t % P)/P;
+    var hx = W*(0.08 + ((n*0.37) % 1)*0.3), hyy = seaY(0.42 + ((n*0.53) % 1)*0.4);
+    if (hx > W*0.42) hx = W*0.4;
+    var s = 7*scl(hyy);
+    if (p < 0.35){
+      var up = Math.sin(p/0.35*Math.PI);
+      ctx.fillStyle = T.seal; ctx.beginPath(); ctx.ellipse(hx, hyy - up*s*0.6, s*0.6, s*0.6*up + 0.01, 0, Math.PI, 0); ctx.fill();
+      if (up > 0.6){ ctx.fillStyle = T.hull; ctx.beginPath(); ctx.arc(hx + s*0.2, hyy - up*s*0.75, s*0.08, 0, Math.PI*2); ctx.fill(); }
+    }
+    for (var r=0;r<2;r++){
+      var q = p - r*0.06; if (q < 0 || q > 0.6) continue;
+      ctx.strokeStyle = T.foam; ctx.globalAlpha = (0.6 - q)*0.9; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.ellipse(hx, hyy, s*(0.8 + q*5), s*(0.18 + q*1.1), 0, 0, Math.PI*2); ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+  }
+  function drawLighthouse(t){
+    var lx = W*(W < 700 ? 0.88 : 0.86), base = duneY(lx), h = Math.min(120, sceneH*0.42, W*0.18), w = h*0.17, top = base - h;
+    var a = t/2200, c = Math.cos(a), dir = c >= 0 ? -1 : 1, len = W*0.75*Math.abs(c), gy = top + h*0.075;
+    var grd = ctx.createLinearGradient(lx, gy, lx + dir*len, gy);
+    grd.addColorStop(0, "rgba(" + T.beam + "," + ((T.dark ? .75 : .55)*Math.abs(c)).toFixed(3) + ")");
+    grd.addColorStop(1, "rgba(" + T.beam + ",0)");
+    ctx.fillStyle = grd; ctx.beginPath(); ctx.moveTo(lx, gy - 2); ctx.lineTo(lx + dir*len, gy - 34*Math.abs(c) - 8); ctx.lineTo(lx + dir*len, gy + 34*Math.abs(c) + 8); ctx.lineTo(lx, gy + 2); ctx.closePath(); ctx.fill();
+    if (Math.abs(c) < 0.12){ ctx.globalAlpha = (0.12 - Math.abs(c))/0.12; ctx.fillStyle = "rgba(" + T.beam + ",.9)"; ctx.beginPath(); ctx.arc(lx, gy, h*0.12, 0, Math.PI*2); ctx.fill(); ctx.globalAlpha = 1; }
+    ctx.fillStyle = T.red;
+    ctx.beginPath(); ctx.moveTo(lx - w*0.62, base + 2); ctx.lineTo(lx - w*0.42, top + h*0.14); ctx.lineTo(lx + w*0.42, top + h*0.14); ctx.lineTo(lx + w*0.62, base + 2); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = T.hull; ctx.fillRect(lx - w*0.58, top + h*0.12, w*1.16, 2.5);
+    ctx.fillStyle = "rgba(" + T.beam + ",1)"; ctx.fillRect(lx - w*0.28, top + h*0.03, w*0.56, h*0.09);
+    ctx.fillStyle = T.hull; ctx.beginPath(); ctx.moveTo(lx - w*0.36, top + h*0.03); ctx.lineTo(lx, top - h*0.035); ctx.lineTo(lx + w*0.36, top + h*0.03); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = "rgba(255,255,255,.75)";
+    for (var i=0;i<3;i++){ ctx.fillRect(lx - 1.5, top + h*(0.3 + i*0.2), 3, 5); }
+  }
+
+  function frame(t){
+    var dt = last ? Math.min(3, (t - last)/16.7) : 1; last = t; if (reduce) dt = 0;
+    var g = ctx.createLinearGradient(0, 0, 0, hy); g.addColorStop(0, T.top); g.addColorStop(1, T.bottom);
+    ctx.globalAlpha = 1; ctx.fillStyle = g; ctx.fillRect(0, 0, W, hy + 1);
+    var fade = ctx.createLinearGradient(0, 0, 0, H*0.6); fade.addColorStop(0, T.bg); fade.addColorStop(1, clear(T.bg)); ctx.globalAlpha = .55; ctx.fillStyle = fade; ctx.fillRect(0, 0, W, H*0.6); ctx.globalAlpha = 1;
+    /* stars at night */
+    for (var z=0;z<stars.length;z++){ var st = stars[z]; ctx.globalAlpha = .35 + .65*Math.abs(Math.sin(t/1500 + st.ph)); ctx.fillStyle = "#ffffff"; ctx.beginPath(); ctx.arc(st.x, st.y, st.r, 0, Math.PI*2); ctx.fill(); }
+    ctx.globalAlpha = 1;
+    /* clouds */
+    for (var c=0;c<clouds.length;c++){ var cl = clouds[c]; cl.x += cl.v*dt; if (cl.x - cl.w*0.5 > W) cl.x = W*0.6; ctx.save(); ctx.globalAlpha = 1; var ca = Math.max(0, Math.min(1, (cl.x - W*0.6)/120)); if (ca > 0){ ctx.globalCompositeOperation = "source-over"; drawCloudA(cl, ca); } ctx.restore(); }
+    /* gulls */
+    ctx.strokeStyle = T.gull; ctx.lineWidth = 1.3; ctx.lineCap = "round";
+    for (var j=0;j<gulls.length;j++){
+      var G = gulls[j]; G.x += G.v*dt; if (G.x > W + 20) G.x = W*0.72;
+      ctx.globalAlpha = Math.max(0, Math.min(1, (G.x - W*0.72)/60));
+      gullShape(G.x, G.y + Math.sin(t/1800 + G.ph)*4, G.s, Math.sin(t/260 + G.ph)*0.45);
+    }
+    ctx.globalAlpha = 1;
+    /* sea */
+    var sg = ctx.createLinearGradient(0, hy, 0, H); sg.addColorStop(0, T.water); sg.addColorStop(1, T.water2);
+    ctx.fillStyle = sg; ctx.fillRect(0, hy, W, H - hy);
+    ctx.strokeStyle = T.foam; ctx.globalAlpha = .7; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(0, hy + .5); ctx.lineTo(W, hy + .5); ctx.stroke(); ctx.globalAlpha = 1;
+    cargo.x -= cargo.v*dt; if (cargo.x < -80) cargo.x = W + 80;
+    drawCargo();
+    ctx.strokeStyle = T.wline; ctx.lineWidth = 1;
+    for (var r=0;r<9;r++){
+      var f = r/9, yy = hy + 5 + f*f*(sceneH - 5) + f*12, sp = t/(1500 - r*110), amp = .6 + f*2.4, wl = 26 + f*50;
+      ctx.globalAlpha = .25 + f*.45; ctx.beginPath();
+      for (var x=0;x<=W;x+=8){ var y = yy + Math.sin(x/wl + sp + r*1.7)*amp; if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y); }
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+    /* sun glints */
+    ctx.strokeStyle = T.foam;
+    for (var k=0;k<sparks.length;k++){ var sp2 = sparks[k], a = Math.pow(Math.max(0, Math.sin(t/700 + sp2.ph)), 10); if (a < .02) continue; ctx.globalAlpha = a*.9; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(sp2.x - sp2.l/2, sp2.y); ctx.lineTo(sp2.x + sp2.l/2, sp2.y); ctx.stroke(); }
+    ctx.globalAlpha = 1;
+    drawBank(t);
+    /* everything on the water, far to near */
+    var items = [];
+    for (var b=0;b<boats.length;b++){
+      var bt = boats[b]; bt.x += bt.dir*bt.v*dt*(0.35 + 0.65*depth(bt.y));
+      if (bt.x < -80 || bt.x > W + 80){
+        if (bt.user){ boats.splice(b, 1); b--; continue; }
+        bt.dir = Math.random() < .5 ? 1 : -1; bt.x = bt.dir > 0 ? -60 : W + 60; bt.y = seaY(0.08 + Math.random()*0.8);
+        bt.col = T.sails[Math.floor(Math.random()*T.sails.length)];
+      }
+      items.push({y:bt.y, f:(function(o){ return function(){ drawSail(o, t); }; })(bt)});
+    }
+    trawler.x += trawler.dir*trawler.v*dt; if (trawler.x < -100){ trawler.x = W + 100; }
+    items.push({y:trawler.y, f:function(){ drawTrawler(t); }});
+    items.push({y:seaY(0.3), f:function(){ drawFerry(t); }});
+    for (var u=0;u<buoys.length;u++){ items.push({y:buoys[u].y, f:(function(o){ return function(){ drawBuoy(o, t); }; })(buoys[u])}); }
+    items.push({y:seaY(0.5), f:function(){ drawHead(t); }});
+    items.sort(function(p, q){ return p.y - q.y; });
+    for (var it=0; it<items.length; it++) items[it].f();
+    /* ripples from clicks */
+    for (var rp=0; rp<ripples.length; rp++){
+      var R = ripples[rp]; R.p += 0.012*Math.max(dt, 1);
+      if (R.p > 1){ ripples.splice(rp, 1); rp--; continue; }
+      ctx.strokeStyle = T.foam; ctx.globalAlpha = (1 - R.p)*.9; ctx.lineWidth = 1.2;
+      ctx.beginPath(); ctx.ellipse(R.x, R.y, 4 + R.p*60*scl(R.y), 1 + R.p*12*scl(R.y), 0, 0, Math.PI*2); ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+    /* island */
+    ctx.fillStyle = T.dune2; ctx.beginPath(); ctx.moveTo(0, H);
+    for (var i=0;i<dune.length;i++){ ctx.lineTo(i*6, dune[i] - 6); }
+    ctx.lineTo(W, H); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = T.dune; ctx.beginPath(); ctx.moveTo(0, H);
+    for (var i2=0;i2<dune.length;i2++){ ctx.lineTo(i2*6, dune[i2]); }
+    ctx.lineTo(W, H); ctx.closePath(); ctx.fill();
+    /* surf on the beach */
+    var surf = (Math.sin(t/1100) + 1)/2;
+    ctx.strokeStyle = T.foam; ctx.lineWidth = 1.6;
+    for (var sw=0; sw<2; sw++){
+      ctx.globalAlpha = sw === 0 ? .85 : .45*(1 - surf); ctx.beginPath(); var startI = -1;
+      for (var i3=0;i3<dune.length;i3++){ var yb = dune[i3] - 6; if (yb > H - 2) continue; var yo = yb + 3 + sw*(3 + surf*5); if (startI < 0){ ctx.moveTo(i3*6, yo); startI = i3; } else ctx.lineTo(i3*6, yo); }
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+    /* marram grass */
+    ctx.strokeStyle = T.grass; ctx.lineWidth = 1; ctx.globalAlpha = .85;
+    for (var q=0;q<dune.length;q+=2){
+      var gx = q*6, gb = dune[q], sway = Math.sin(t/900 + q*0.4)*1.8;
+      if (gb > H - 10) continue;
+      ctx.beginPath(); ctx.moveTo(gx, gb); ctx.lineTo(gx - 2 + sway, gb - 8); ctx.moveTo(gx, gb); ctx.lineTo(gx + 2 + sway, gb - 6); ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+    /* sheep */
+    for (var k2=0;k2<sheep.length;k2++){
+      var S = sheep[k2], sy = duneY(S.x) + 3;
+      ctx.fillStyle = T.white; ctx.strokeStyle = T.hull; ctx.lineWidth = .8;
+      ctx.beginPath(); ctx.ellipse(S.x, sy - S.s, S.s*1.5, S.s, 0, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = T.hull; ctx.beginPath(); ctx.ellipse(S.x + S.s*1.6, sy - S.s*1.1 + Math.sin(t/1500 + S.ph)*0.6, S.s*0.5, S.s*0.4, 0, 0, Math.PI*2); ctx.fill();
+    }
+    drawLighthouse(t);
+  }
+  function loop(t){ if (!running) return; frame(t || 0); requestAnimationFrame(loop); }
+  function resize(){
+    var r = cv.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = Math.max(r.width, 1); H = Math.max(r.height, 1);
+    cv.width = Math.round(W*dpr); cv.height = Math.round(H*dpr); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    build(); last = 0; frame(reduce ? 2600 : 16);
+  }
+  function start(){ if (reduce || running || !visible || document.hidden) return; running = true; last = 0; requestAnimationFrame(loop); }
+  function stop(){ running = false; }
+  readTokens(); resize(); start();
+  if (window.ResizeObserver){ new ResizeObserver(function(){ resize(); }).observe(cv); } else { window.addEventListener("resize", resize); }
+  if (window.IntersectionObserver){ new IntersectionObserver(function(es){ visible = es[0].isIntersecting; if (visible) start(); else stop(); }).observe(cv); }
+  document.addEventListener("visibilitychange", function(){ if (document.hidden) stop(); else start(); });
+  function retheme(){ readTokens(); build(); frame(16); }
+  if (window.matchMedia){ var mq = window.matchMedia("(prefers-color-scheme: dark)"); if (mq.addEventListener) mq.addEventListener("change", retheme); }
+  /* click the sea to set sail */
+  var hint = document.getElementById("hint");
+  function seaPoint(e){ var r = cv.getBoundingClientRect(); return {x:e.clientX - r.left, y:e.clientY - r.top}; }
+  hero.addEventListener("mousemove", function(e){ if (e.target.closest("a,button,p,h1")) { hero.style.cursor = ""; return; } var p = seaPoint(e); hero.style.cursor = (p.y > hy + 4 && p.y < duneY(p.x) - 4) ? "pointer" : ""; });
+  hero.addEventListener("click", function(e){
+    if (e.target.closest("a,button")) return;
+    var p = seaPoint(e); if (p.y <= hy + 4 || p.y >= duneY(p.x) - 4) return;
+    ripples.push({x:p.x, y:p.y, p:0});
+    var nb = newBoat(p.x, p.y, p.x < W*0.5 ? 1 : -1, true); nb.v = .55 + Math.random()*.3; boats.push(nb);
+    launched++; if (boats.length > 22){ for (var i=0;i<boats.length;i++){ if (boats[i].user){ boats.splice(i, 1); break; } } }
+    if (hint){ hint.textContent = launched === 1 ? "Fair winds!" : launched + " boats launched"; hint.classList.add("on"); }
+    if (reduce) frame(2600);
+  });
+})();
 </script>
 </body>
 </html>
